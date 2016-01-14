@@ -3,8 +3,8 @@
 * [Theory](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_THEORY)
 * Projects
 * Subsystems
+  * [Drive Base](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DRIVEBASE)
   * [Robot Arm](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ARM)
-  * Charging Probe
 * Components
   * Controllers
     * [Diagnostics Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DC)
