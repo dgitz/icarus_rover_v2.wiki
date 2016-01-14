@@ -1,5 +1,6 @@
 * [Home](https://github.com/dgitz/icarus_rover_v2/wiki)
 * [Rover Concept](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_CONCEPT)
+* [Brainstorm](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_BRAINSTORM)
 * [Architecture](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ARCHITECTURE)
 * [Theory](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_THEORY)
 * Projects
