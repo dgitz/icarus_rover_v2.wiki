@@ -10,11 +10,12 @@
 
 # Rover Lift
 
- ## Suggested Components
+## Suggested Components
    1. Robot Shop 50kg Micro Load Cell
    1. Robot Shop Pololu 12V Geared Motor w/ Encoder RB-Pol-124
 
 # Drive Base
+
 * 6 Wheeled
 * Articulated Steering
 * Front Wheel Ackermann Steering
