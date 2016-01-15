@@ -5,13 +5,6 @@
 * Ground hole sensors (3D Camera?)
 * 2 Robot Arms on front w/ space for 3rd 
 * Investigate "rtklib": [rtklib](http://www.rtklib.com/)
-* 
-
-# Rover Lift
-
-## Suggested Components
-   1. Robot Shop 50kg Micro Load Cell
-   1. Robot Shop Pololu 12V Geared Motor w/ Encoder RB-Pol-124
 
 # Test-Stand
 * Safety pins, grounded to Chassis
