@@ -3,6 +3,9 @@
 1. Measure if deflection amount != calibration on all wheels
 1. Lift system should keep Rover level while going up/down stairs
 1. Lift system should be anti-backdrive.
+1. Use Gear & Rack system
+1. Use a Servo w/ Wedge to rotate Lift Leg
+1. Have rubber pad on foot w/ force sensor
 
 
 
