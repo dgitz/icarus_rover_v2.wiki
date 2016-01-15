@@ -1,4 +1,5 @@
 # Comments
+* How to measure suspension deflection?
 * 6 Wheeled
 * Articulated Steering
 * Front Wheel Ackermann Steering
