@@ -6,6 +6,9 @@
 * 2 Robot Arms on front w/ space for 3rd 
 * Investigate "rtklib": [rtklib](http://www.rtklib.com/)
 
+# Structure
+* Use padding on corners to prevent damage from falling over
+
 # Test-Stand
 * Safety pins, grounded to Chassis
 * Power-On Self-Test (POST)
