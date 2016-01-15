@@ -8,3 +8,5 @@
 
 
 # Suggested Components
+1. Scanning LIDAR: Robotshop RPILIDAR RB-Rpk-01
+
