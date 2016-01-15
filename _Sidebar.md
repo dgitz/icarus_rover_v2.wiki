@@ -6,6 +6,7 @@
 * Projects
 * Subsystems
   * [Drive Base](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DRIVEBASE)
+  * [Sensor Array](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SENSOR_ARRAY)
   * [Rover Lift](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ROVERLIFT)
   * [Robot Arm](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ARM)
 * Components
