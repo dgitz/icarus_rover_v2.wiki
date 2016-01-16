@@ -2,6 +2,7 @@
 
 # Suggested Components
 1. Scanning LIDAR: Robotshop RPILIDAR RB-Rpk-01
+1. https://www.pololu.com/product/2741/resources
 
 # Sensor Systems
 
