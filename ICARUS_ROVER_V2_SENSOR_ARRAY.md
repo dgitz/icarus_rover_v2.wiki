@@ -10,3 +10,14 @@
 # Suggested Components
 1. Scanning LIDAR: Robotshop RPILIDAR RB-Rpk-01
 
+# Sensor Systems
+
+## LIDAR
+ * Pitch/Roll mount
+
+## Positioning & Orientation
+
+## Front Camera/Depth Sensor
+ * Pitch/Pan mount
+
+
