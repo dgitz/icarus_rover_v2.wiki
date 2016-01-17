@@ -9,6 +9,7 @@
    1. Ability to observe faults in System
    1. Ability to clear faults in System
    1. Ability to avoid faults in System
+   1. Ability to present faults in System clearly
 
 # Structure
 * Use padding on corners to prevent damage from falling over
