@@ -5,6 +5,10 @@
 * Ground hole sensors (3D Camera?)
 * 2 Robot Arms on front w/ space for 3rd 
 * Investigate "rtklib": [rtklib](http://www.rtklib.com/)
+* Develop limited self-aware-ness:
+   1. Ability to observe faults in System
+   1. Ability to clear faults in System
+   1. Ability to avoid faults in System
 
 # Structure
 * Use padding on corners to prevent damage from falling over
