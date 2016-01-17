@@ -1,1 +1,1 @@
-Welcome to the icarus_rover_v2 wiki!
+Welcome to the landing page for the ICARUS Rover v2.  This project is an extension of the [ICARUS Rover v1](https://github.com/dgitz/icarus_rover/wiki) and offers a multitude of enhancements and upgrades.
