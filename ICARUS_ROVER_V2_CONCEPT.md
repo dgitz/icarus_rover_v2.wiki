@@ -16,7 +16,10 @@
 
 # Testing and Validation
  1. Unit-testing & End-to-End Testing
+   * Test elements of code (unit-testing)
+   * Test major functionality of code (End-to-End Testing)
  1. State Machine Testing
+   * Generate test inputs and check correct State Machine states/actions.
  1. Power-On Self-Test (POST)
    1. Front/Rear Steering
    1. Forward/Backwards movement (w/ Encoder)
