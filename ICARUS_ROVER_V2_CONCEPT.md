@@ -14,6 +14,16 @@
 # Structure
 * Use padding on corners to prevent damage from falling over
 
+# Testing and Validation
+ 1. Unit-testing & End-to-End Testing
+ 1. State Machine Testing
+ 1. Power-On Self-Test (POST)
+   1. Front/Rear Steering
+   1. Forward/Backwards movement (w/ Encoder)
+   1. Articulator
+   1. Up/Down Lift
+     1. Wheel Blade extension on Lift Up
+
 # Test-Stand
 * Safety pins, grounded to Chassis
 * Power-On Self-Test (POST)
