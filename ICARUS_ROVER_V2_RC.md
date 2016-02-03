@@ -1,6 +1,7 @@
 # Launch
 
 One launch file will launch all Tasks on all Devices.  To assign tasks to devices there are 4 assignment choices, and these assignment options are launched in the following order:
+
 1. Safety: Any Tasks that are deemed Safety related are launched first.  These Tasks will only be launched to the Robot Controller Board.
 1. Diagnostic: These Tasks are launched next.  These Tasks can be specified for a given Device.
 1. Device: These Tasks are launched next.  These Tasks are assigned a specific Device to run on.  This is normally required for Hardware constraints.
