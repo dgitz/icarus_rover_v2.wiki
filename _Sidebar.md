@@ -12,10 +12,12 @@
   * [Power System](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_POWER)
 * Components
   * Controllers
-    * [Diagnostics Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DC)
     * [Robot Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_RC)
-    * [Motion Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_MC)
-    * [Sonic Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SC)
+    * [Power Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_PC)
+    * [Drive Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DC)
+    * [Lift Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_LC)
+    * [Arm Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_AC)
+    * [Vision Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_VC)
   * Sensors
   * Actuators
   * [Power](https://github.com/dgitz/icarus_rove_v2/wiki/ICARUS_ROVER_V2_POWER)
