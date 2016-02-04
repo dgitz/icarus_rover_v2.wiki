@@ -12,10 +12,11 @@ Each Task can be run in a "Profiler" mode that will fully load the Task with Pub
 
 # Launch
 
-One launch file will launch all Tasks on all Devices.  To assign tasks to devices there are 4 assignment choices, and these assignment options are launched in the following order:
+One launch file will launch all Tasks on all Devices.  To assign tasks to devices there are 5 assignment choices, and these assignment options are launched in the following order:
 
 1. Safety: Any Tasks that are deemed Safety related are launched first.  These Tasks will only be launched to the Robot Controller Board.
 1. Diagnostic: These Tasks are launched next.  These Tasks can be specified for a given Device.
+1. All: These Tasks are launched next.  These Tasks are launched on every Device.
 1. Device: These Tasks are launched next.  These Tasks are assigned a specific Device to run on.  This is normally required for Hardware constraints.
 1. Balanced: These Tasks are launched last.  For these Tasks it does not matter what Device they are assigned and will be assigned based on CPU, RAM and network usage.
 
