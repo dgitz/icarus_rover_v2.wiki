@@ -20,4 +20,4 @@ Requires:
 Total:
 * 12 PWM Outputs
 * 4 Digital Inputs
-* 
+* Others...
