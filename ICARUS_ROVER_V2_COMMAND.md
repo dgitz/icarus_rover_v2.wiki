@@ -28,18 +28,19 @@ One launch file will launch all Tasks on all Devices.  To assign tasks to device
 There are 4 Levels of Diagnostic Scans:
 
 1. Level 1
-  * Rate: 1 Second
-  * Purpose: Serves as a general Heartbeat.  
+  * Cycle Time: 1 Second
+  * Purpose: Serves as a general Heartbeat.  This is normally performed by each Task but can be initiated remotely.
 
 1. Level 2
-  * Rate: 10 Seconds
-  * Purpose: Checks all variable states.
+  * Cycle Time: 10 Seconds
+  * Purpose: Checks all variable states.  This is normally performed by each Task but can be initiated remotely.
 
 1. Level 3
-  * Rate: 100 Seconds or at the request of the Central Diagnostics Task
+  * Cycle Time: 100 Seconds or at the request of the Central Diagnostics Task.
+  * Purpose: 
 
 1. Level 4
-  * Rate: 1000 Seconds or at the request of the Central Diagnostics Task
+  * Cycle Time: 1000 Seconds or at the request of the Central Diagnostics Task
   * Purpose: Runs complete state machine testing.  
 
 Each Task running on the Rover will publish Diagnostic Messages.  Additionally a Controller Diagnostics Task will run on each Controller Board that monitors CPU usage, RAM usage and network throughput.  A Central Diagnostics Task will run on the Robot Controller that monitors all Diagnostic messages.
