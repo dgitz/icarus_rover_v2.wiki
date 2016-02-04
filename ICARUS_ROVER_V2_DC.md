@@ -16,3 +16,8 @@ Requires:
 * 2x2 Digital Inputs for Motor Quadrature Encoders
 * 6 PWM Outputs for Wheel Blade Servo's
 * Control Bus (to DCB)
+
+Total:
+* 12 PWM Outputs
+* 4 Digital Inputs
+* 
