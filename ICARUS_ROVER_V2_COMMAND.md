@@ -6,6 +6,10 @@
    1. Running processes
    1. Linux/Kernel errors
 
+# Profiler
+
+Each Task can be run in a "Profiler" mode that will fully load the Task with Publishers and Subscribers and will report CPU usage, RAM usage and network throughput.
+
 # Launch
 
 One launch file will launch all Tasks on all Devices.  To assign tasks to devices there are 4 assignment choices, and these assignment options are launched in the following order:
