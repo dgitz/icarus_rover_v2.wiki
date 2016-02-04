@@ -21,6 +21,5 @@
     * [Vision Controller Board](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_VC)
   * Sensors
   * Actuators
-  * [Power](https://github.com/dgitz/icarus_rove_v2/wiki/ICARUS_ROVER_V2_POWER)
-  * [Visualization](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_VIZ)
+* [Visualization](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_VIZ)
 * [Troubleshooting](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_V2_TSHOOT)
