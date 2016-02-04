@@ -16,3 +16,10 @@ Requires:
 * 4 Analog Inputs for Force Pads
 * 2 Sensor Inputs for Sonar Sensors
 * Control Bus (to LCB)
+
+Total:
+* 8 PWM Outputs
+* 16 Digital Inputs
+* 8 Digital Outputs
+* 4 Analog Inputs
+* Others...
