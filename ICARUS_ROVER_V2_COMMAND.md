@@ -5,3 +5,32 @@
    1. RAM usage
    1. Running processes
    1. Linux/Kernel errors
+
+# Launch
+
+One launch file will launch all Tasks on all Devices.  To assign tasks to devices there are 4 assignment choices, and these assignment options are launched in the following order:
+
+1. Safety: Any Tasks that are deemed Safety related are launched first.  These Tasks will only be launched to the Robot Controller Board.
+1. Diagnostic: These Tasks are launched next.  These Tasks can be specified for a given Device.
+1. Device: These Tasks are launched next.  These Tasks are assigned a specific Device to run on.  This is normally required for Hardware constraints.
+1. Balanced: These Tasks are launched last.  For these Tasks it does not matter what Device they are assigned and will be assigned based on CPU, RAM and network usage.
+
+# Diagnostics
+There are 4 Levels of Diagnostic Scans:
+
+1. Level 1
+  * Rate: 1 Second
+  * Purpose: Serves as a general Heartbeat.  
+
+1. Level 2
+  * Rate: 10 Seconds
+  * Purpose: Checks all variable states.
+
+1. Level 3
+  * Rate: 100 Seconds or at the request of the Central Diagnostics Task
+
+1. Level 4
+  * Rate: 1000 Seconds or at the request of the Central Diagnostics Task
+  * Purpose: Runs complete state machine testing.  
+
+Each Task running on the Rover will publish Diagnostic Messages.  Additionally a Controller Diagnostics Task will run on each Controller Board that monitors CPU usage, RAM usage and network throughput.  A Central Diagnostics Task will run on the Robot Controller that monitors all Diagnostic messages.
