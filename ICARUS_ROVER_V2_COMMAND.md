@@ -20,6 +20,10 @@ One launch file will launch all Tasks on all Devices.  To assign tasks to device
 1. Device: These Tasks are launched next.  These Tasks are assigned a specific Device to run on.  This is normally required for Hardware constraints.
 1. Balanced: These Tasks are launched last.  For these Tasks it does not matter what Device they are assigned and will be assigned based on CPU, RAM and network usage.
 
+## References
+[Launch XML](http://wiki.ros.org/roslaunch/XML)
+[Launch Large Projects](http://wiki.ros.org/roslaunch/Tutorials/Roslaunch%20tips%20for%20larger%20projects)
+
 # Diagnostics
 There are 4 Levels of Diagnostic Scans:
 
