@@ -41,4 +41,6 @@
 1. Andymark 12Vdc-5Vdc Converter am-3068
 1. Sparkfun Venus GPS w/ SMA Connector (WAAS Compatible)
 1. Robot Shop DC-DC Converter, adjustable RB-Dfr-222
+1. [Pridopia Hat](http://www.pridopia.co.uk/pi-9685-23017-lp.html)
+1. 
 
