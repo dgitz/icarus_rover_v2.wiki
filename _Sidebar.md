@@ -12,6 +12,7 @@
   * [Robot Arm](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ARM)
   * [Power System](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_POWER)
 * Components
+  * [Control Board](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_CONTROLBOARD)
   * Controllers
     * [Robot Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_RC)
     * [Power Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_PC)
