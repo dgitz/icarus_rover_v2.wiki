@@ -3,6 +3,7 @@
 * [Brainstorm](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_BRAINSTORM)
 * [Architecture](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ARCHITECTURE)
 * [Theory](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_THEORY)
+* [Design Principles](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DESIGNPRINCIPLES)
 * Projects
 * Subsystems
   * [Command](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMMAND)
