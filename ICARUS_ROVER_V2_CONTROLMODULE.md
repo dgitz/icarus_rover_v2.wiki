@@ -27,4 +27,5 @@ Note: These Requirements are still under development and are subject to change.
 |SPI Ports            |    ?       |        ?         |      ?              |        ?           |
 
 [1] A GPIO Board with all this I/O is probably not feasible.  As such, the Lift Controller can be split into 2 Lift Controllers, or 2 GPIO Boards may be stacked onto 1 Lift Controller Board.
+
 [2] There will eventually be 2 or more Arms on the ICARUS Rover.  Each one will be controlled by an Arm Controller.
