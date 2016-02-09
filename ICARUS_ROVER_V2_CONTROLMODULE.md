@@ -25,4 +25,4 @@ Note: These Requirements are still under development and are subject to change.
 |I2C Ports      |    ?       |        ?         |      ?          |        ?       |
 |SPI Ports      |    ?       |        ?         |      ?          |        ?       |
 
-
+[1] A GPIO Board with all this I/O is probably not feasible.  As such, the Lift Controller can be split into 2 Lift Controllers, or 2 GPIO Boards may be stacked onto 1 Lift Controller Board.
