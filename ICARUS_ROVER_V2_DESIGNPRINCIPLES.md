@@ -9,6 +9,9 @@ This document details all design best-practices and standards for the ICARUS Rov
   * Acceleration: meter/second^2
   * Angle: Degrees
 
+# Timing
+All Compute Modules and Controller Modules should be time synchronized in ROS via chrony and a GPS Receiver.
+
 # Pose
 ## Orientation
 ### Heading
