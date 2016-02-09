@@ -1,3 +1,15 @@
+# Sensor Array
+
+## Image Recognition
+
+Use Cascade Neural Network:
+1. Lines (position)
+1. Shapes
+1. Description (colors)
+1. Objects and Position
+
+Train NN's in Matlab, generate XML files.  Generate checksum by summing weights, for file integrity checking.
+
 # Inspiration
 
 # Suggested Components
