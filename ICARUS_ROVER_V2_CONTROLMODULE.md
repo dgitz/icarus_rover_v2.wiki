@@ -11,7 +11,9 @@ The Control Board is based on a [Raspberry Pi 2 Model B](http://www.makershed.co
 # GPIO Board
 
 ## Requirements
-| I/O           | Drive Base | Power Controller | Lift Controller | Arm Controller |
+Note: These Requirements are still under development and are subject to change.
+
+| I/O           | Drive Base | Power Controller | Lift Controller [1] | Arm Controller |
 |---------------|:----------:|:----------------:|:---------------:|:--------------:|
 |Analog Input   | 0          |        0         |      4          |        0       | 
 |Analog Output  | 0          |        0         |      0          |        0       | 
@@ -22,4 +24,5 @@ The Control Board is based on a [Raspberry Pi 2 Model B](http://www.makershed.co
 |UART Ports     |    ?       |        ?         |      ?          |        ?       |
 |I2C Ports      |    ?       |        ?         |      ?          |        ?       |
 |SPI Ports      |    ?       |        ?         |      ?          |        ?       |
+
 
