@@ -13,9 +13,13 @@ The Control Board is based on a [Raspberry Pi 2 Model B](http://www.makershed.co
 ## Requirements
 | I/O           | Drive Base | Power Controller | Lift Controller | Arm Controller |
 |---------------|:----------:|:----------------:|:---------------:|:--------------:|
-|Analog Input   | 0          |        0         |      0          |        0       | 
+|Analog Input   | 0          |        0         |      4          |        0       | 
 |Analog Output  | 0          |        0         |      0          |        0       | 
-|Digital Input  | 0          |        0         |      0          |        0       | 
-|Digital Output | 0          |        0         |      0          |        0       | 
-| GPIO          | 0          |        0         |      0          |        0       | 
-|PWM Output     | 12         |        0         |      0          |        0       | 
+|Digital Input  | 0          |        0         |      16         |        0       | 
+|Digital Output | 4          |        0         |      8          |        0       | 
+|GPIO           | 0          |        0         |      0          |        0       | 
+|PWM Output     | 12         |        0         |      8          |        0       | 
+|UART Ports     |    ?       |        ?         |      ?          |        ?       |
+|I2C Ports      |    ?       |        ?         |      ?          |        ?       |
+|SPI Ports      |    ?       |        ?         |      ?          |        ?       |
+
