@@ -8,6 +8,22 @@
    1. Running processes
    1. Linux/Kernel errors
 
+# Logging
+
+* Use Solid-State Drive for Logging
+
+# Rover State Machine
+
+* Easily expandable
+* Automatic scenario testing
+
+# Web Access
+
+* Data gets pushed from ROS.
+* Select Robots from Web Page, basic diagnostics.
+* Map of environment (photo-realistic) w/ location of Robot.
+
+
 # Personality/Mood
 * Personality is relatively fixed, slow changing.
 * Mood can be very dynamic.
