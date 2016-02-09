@@ -13,16 +13,18 @@ The Control Board is based on a [Raspberry Pi 2 Model B](http://www.makershed.co
 ## Requirements
 Note: These Requirements are still under development and are subject to change.
 
-| I/O           | Drive Base | Power Controller | Lift Controller [1] | Arm Controller |
-|---------------|:----------:|:----------------:|:---------------:|:--------------:|
-|Analog Input   | 0          |        0         |      4          |        0       | 
-|Analog Output  | 0          |        0         |      0          |        0       | 
-|Digital Input  | 0          |        0         |      16         |        0       | 
-|Digital Output | 4          |        0         |      8          |        0       | 
-|GPIO           | 0          |        0         |      0          |        0       | 
-|PWM Output     | 12         |        0         |      8          |        0       | 
-|UART Ports     |    ?       |        ?         |      ?          |        ?       |
-|I2C Ports      |    ?       |        ?         |      ?          |        ?       |
-|SPI Ports      |    ?       |        ?         |      ?          |        ?       |
+| I/O                 | Drive Base | Power Controller | Lift Controller [1] | Arm Controller [2] |
+|---------------------|:----------:|:----------------:|:-------------------:|:------------------:|
+|Force Sensor Input   | 0          |        0         |      4              |        2           | 
+|Analog Input         | 0          |        0         |      0              |        0           | 
+|Analog Output        | 0          |        0         |      0              |        0           | 
+|Digital Input        | 0          |        0         |      16             |        0           | 
+|Digital Output       | 4          |        0         |      8              |        0           | 
+|GPIO                 | 0          |        0         |      0              |        0           | 
+|PWM Output           | 12         |        0         |      8              |        6           | 
+|UART Ports           |    ?       |        ?         |      ?              |        ?           |
+|I2C Ports            |    ?       |        ?         |      ?              |        ?           |
+|SPI Ports            |    ?       |        ?         |      ?              |        ?           |
 
 [1] A GPIO Board with all this I/O is probably not feasible.  As such, the Lift Controller can be split into 2 Lift Controllers, or 2 GPIO Boards may be stacked onto 1 Lift Controller Board.
+[2] There will eventually be 2 or more Arms on the ICARUS Rover.  Each one will be controlled by an Arm Controller.
