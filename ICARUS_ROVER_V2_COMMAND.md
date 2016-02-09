@@ -1,3 +1,5 @@
+# Command
+
 # Comments
  * Health monitoring
    1. CPU Temperature
@@ -5,6 +7,19 @@
    1. RAM usage
    1. Running processes
    1. Linux/Kernel errors
+
+# Personality/Mood
+* Personality is relatively fixed, slow changing.
+* Mood can be very dynamic.
+
+|         Moods                |        Personalities         |
+|:----------------------------:|:----------------------------:|
+| Happy                        | Exploration                  |                      
+| Confused                     | Helpful                      |
+| Interested                   | Disposition (Happy/Sad)      |
+| Understanding                | Focus                        |
+| Sad                          | Cautious                     |
+
 
 # Profiler
 
