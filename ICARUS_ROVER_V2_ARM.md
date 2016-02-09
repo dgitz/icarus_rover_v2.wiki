@@ -2,6 +2,10 @@
 
 The ICARUS Rover Arm will be at least a 4 (5?)-axis Arm capable of grabbing and manipulating a variety of objects.  The Arm will have a gripper that has a force sensor, as well as an Universal Tool Attachment point.  Different Tools will be placed next to the Rover's Payload Box.
 
+# Arm Camera
+
+Each Rover Arm will have a small Camera on its end-effector.  This camera can be used for manual control and automatic control.  It is currently unknown if the image recognition tasks for these cameras will be placed on the local Arm Controller or on the Sensor Computer.
+
 # Universal Tool Attachment
 
 Requirements:
