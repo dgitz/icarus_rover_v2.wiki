@@ -11,6 +11,16 @@ This document details all design best-practices and standards for the ICARUS Rov
 
 # Pose
 ## Orientation
+### Heading
+The orientation of the Rover relative to True North. Whenever the term "Heading" is used, this equates to the standard Compass Heading Definition:
+* North: 0/360 Degrees
+* East: 90 Degrees
+* South: 180 Degrees
+* West: 270 Degrees
+
+### Bearing
+The orientation of the Rover relative to another reference direction.  This angle ranges from 0 to 359.9 Degrees.  For example, if the other reference direction is True North, the Bearing is equivalent to Heading.
+
 
 ## Position
 ### Global Frame ("/map")
