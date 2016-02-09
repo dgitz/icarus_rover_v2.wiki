@@ -1,5 +1,10 @@
 # Sensor Controller
-The Sensor Controller is responsible for interfacing with data-intensive Sensors, such as:
+The Sensor Controller interfaces with data-intensive Sensors, such as:
 * LIDAR Array
 * Cameras
+* Positioning
 
+The Sensor Controller is responsible for the following computations:
+* Environment Mapping
+* Image Classification/Target Tracking
+* Pose Computation
