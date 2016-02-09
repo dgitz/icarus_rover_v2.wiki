@@ -1,5 +1,9 @@
 # Command
 
+# Power-On Self-Test (POST)
+
+1. Perform 360 degree turn in place.
+
 # Comments
  * Health monitoring
    1. CPU Temperature
