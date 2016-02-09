@@ -1,5 +1,12 @@
 # Command
 
+# Power-On Calibration (POC)
+
+1. Drive-forwards: Calibrate Encoder w/ IMU X-Acceleration
+1. Turn Left/right: Calibrate Encoder w/ Gyro Axis Yaw Rate
+1. Laser: Calibrate w/ flip-up paddle
+1. Camera Tracking/Video: Have on--board projector display bouncing ball.  3D Camera calibrates and tracks via Pan/Tilt mechanism.
+ 
 # Power-On Self-Test (POST)
 
 1. Perform 360 degree turn in place.
