@@ -20,7 +20,7 @@
     * [Drive Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DC)
     * [Lift Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_LC)
     * [Arm Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_AC)
-    * [Vision Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_VC)
+    * [Sensor Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SC)
   * Sensors
   * Actuators
 * [Simulation](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SIM)
