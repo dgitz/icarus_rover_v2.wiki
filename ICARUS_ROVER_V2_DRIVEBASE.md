@@ -14,7 +14,8 @@
  1. Robot Shop L12 12V 50mm Linear Actuator RB-Fir-10
 
 # Wheel
-* 
+* 4x2 Blades that extend for high traction.
+* Blades are actuated by 1 Servo in each Wheel.
 
 # References
 
