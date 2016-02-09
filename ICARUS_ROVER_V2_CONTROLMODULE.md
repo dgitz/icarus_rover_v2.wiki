@@ -8,6 +8,11 @@ The ICARUS System is controlled by multiple _Control Modules_.  Each Control Mod
 
 The Control Board is based on a [Raspberry Pi 2 Model B](http://www.makershed.com/products/raspberry-pi-2).  The Control Board communicates over Ethernet to other Control Boards.  
 
+## Requirements
+
+* 4 USB Ports
+* Ethernet Port
+
 # GPIO Board
 
 ## Requirements
