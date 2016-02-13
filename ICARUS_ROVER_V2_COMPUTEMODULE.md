@@ -13,6 +13,7 @@ Each Compute Module should have the following:
 * Video out (HDMI or DVI)
 * 5V Power Input
 * External Storage (microSD preferred)
+* 1 GB RAM (at least)
 * Audio Out
 * No powered fan for heat sink
 * Safe shutdown
