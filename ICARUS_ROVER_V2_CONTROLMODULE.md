@@ -23,7 +23,8 @@ Note: These Requirements are still under development and are subject to change.
 |Force Sensor Input   | 0          |        0         |      4              |        2           | 
 |Analog Input         | 0          |        0         |      0              |        0           | 
 |Analog Output        | 0          |        0         |      0              |        0           | 
-|Digital Input        | 0          |        0         |      16             |        0           | 
+|Digital Input        | 0          |        0         |      8              |        0           | 
+|Quadrature Input     | 4          |        0         |      8              |        0           |
 |Digital Output       | 4          |        0         |      8              |        0           | 
 |GPIO                 | 0          |        0         |      0              |        0           | 
 |PWM Output           | 12         |        0         |      8              |        6           | 
