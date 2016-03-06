@@ -26,6 +26,8 @@ Lift LED State:
 1. Use Gear & Rack system
 1. Use a Servo w/ Wedge to rotate Lift Leg
 1. Have rubber pad on foot w/ force sensor
+1. Use 1 motor for Front and Back.  
+1. Design for stall at low-voltage for 1/2 Robot Weight.  Have thermal sensor on motor that monitors temperature and turns cooling fan on/off.
 
 # Suggested Components
 1. Robot Shop 50kg Micro Load Cell
