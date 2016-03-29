@@ -1,6 +1,11 @@
 # Design Principles
 
 This document details all design best-practices and standards for the ICARUS Rover V2.
+# Software Testing
+* Unit Testing: All Software programs (nodes) shall have associated extensive unit-testing, including:
+  * Unit-Test node will publish sample messages for every topic that an Under-Test node subscribes to.
+  * Unit-Test node will subscribe to all topics than an Under-Test node publishes.
+  * Unit-Test node will examine all messages received from Under-Test node and determine validity of test.
 
 # Units
 * SI Units will be used wherever possible, including:
