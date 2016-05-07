@@ -24,6 +24,7 @@ Requirements:
 * Camera in Arm for obstacle detection
 
 # Suggested Components
+1. Camera: https://www.sparkfun.com/products/13873
 1. Robot Arm: LynxMotion AL5DCU-KT
 1. Sparkfun uArm
 1. http://www.lynxmotion.com/p-1032-ssc-32u-usb-servo-controller.aspx
