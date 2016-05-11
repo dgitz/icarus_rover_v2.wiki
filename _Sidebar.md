@@ -24,6 +24,6 @@
     * [Arm Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_AC)
   * Sensors
   * Actuators
-* [Diagnostic[(https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DIAGNOSTIC)
+* [Diagnostic](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DIAGNOSTIC)
 * [Simulation](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SIM)
 * [Troubleshooting](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_V2_TSHOOT)
