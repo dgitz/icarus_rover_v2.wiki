@@ -19,9 +19,15 @@ Instructions
   `Logger *logger = new Logger(ros::this_node::getName());`
 
 1. Use one of the log_* functions for logging:
+
   `logger->log_debug("");`
+
   `logger->log_info("");`
+
   `logger->log_notice("");`
+
   `logger->log_warn("");`
+
   `logger->log_error("");`
+
   `logger->log_fatal("");`
