@@ -6,7 +6,7 @@ Instructions
 
 1. Ensure the library definition for the logger is present in CMakeLists.txt
 
-  `add_library(logger src/logger.cpp)`
+  `add_library(logger util/logger.cpp)`
 
 1. Ensure the folder /tmp/output exists (this is where the log output files will go).
 1. Add logger to the available library for a node:
