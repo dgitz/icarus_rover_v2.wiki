@@ -1,7 +1,10 @@
 This page provides instructions for using various aspects of the software environment.
 
 # Timing
+## Sync
 ## PPS
+
+
 ## Timed Loops
 
 # Resources Used
