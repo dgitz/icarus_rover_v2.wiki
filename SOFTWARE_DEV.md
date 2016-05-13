@@ -2,12 +2,19 @@ This page provides instructions for using various aspects of the software enviro
 
 # Timing
 ## Sync
+If the parameter "require_pps_to_start" is set to "true", the node will not run user code until it receives at least 1 pps input.
 ## PPS
-
+Pulse Per Second.  The topic "/pps" is a 1 Hz signal that any node can listen to.  
 
 ## Timed Loops
+ * Fast Loop: 50 Hz
+ * Medium Loop: 10 Hz
+ * Slow Loop: 1 Hz
+    * Resource Check (CPU / RAM)
+ * Very Slow Loop: 0.1 Hz
 
 # Resources Used
+Each node will report its PID, CPU Usage (in %) and RAM Usage (in MegaBytes).
 
 # Logging
 
