@@ -7,6 +7,15 @@
 * 2 Robot Arms on front w/ space for 3rd 
 * 
 
+# Website
+http://hackaday.com/2016/04/15/weight-tracking-wise-cracking-iot-bathroom-scale/
+http://hackaday.com/2015/12/27/iot-power-strip-lets-you-control-all-your-holiday-lights/
+http://hackaday.com/2015/09/15/hackaday-prize-semifinalist-a-full-stack-iot-platform/
+http://hackaday.com/2015/09/03/why-iot-will-fail-and-how-to-save-it/
+http://hackaday.com/2015/06/02/iot-enabled-thomas-the-tank-engine/
+http://hackaday.com/2016/04/29/connect-all-your-iot-through-your-pi-3/
+
+
 # Positioning
 ## Comments
 * Investigate "rtklib": [rtklib](http://www.rtklib.com/)
