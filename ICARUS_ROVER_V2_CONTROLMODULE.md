@@ -45,4 +45,6 @@ Note: These Requirements are still under development and are subject to change.
 [2] There will eventually be 2 or more Arms on the ICARUS Rover.  Each one will be controlled by an Arm Controller.
 
 # Boot 
-Control Modules run /etc/rc.local on boot
+Control Modules run /etc/init.d/rover_boot on Startup.  To update boot script:
+`sudo update-rc.d rover_boot defaults`
+
