@@ -45,7 +45,16 @@ Note: These Requirements are still under development and are subject to change.
 [2] There will eventually be 2 or more Arms on the ICARUS Rover.  Each one will be controlled by an Arm Controller.
 
 # Boot 
-Control Modules run 
+Control Modules run ~/scripts/rover_boot after the network interfaces come up.
+
+## Boot Sequence
+1. Normal Linux boot
+2. After Network Interfaces come up run ~/scripts/rover_boot
+  1. Turn Power LED (RED) Off
+  2. Create Boot Log File @ /home/robot/logs/
+  3. Ping ROS_MASTER.  
+  4. If Ping is successful turn Power LED (RED) On
+  5. If Ping is not successful exit.
 
 # References
 http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id
