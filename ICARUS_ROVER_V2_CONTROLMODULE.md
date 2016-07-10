@@ -45,9 +45,8 @@ Note: These Requirements are still under development and are subject to change.
 [2] There will eventually be 2 or more Arms on the ICARUS Rover.  Each one will be controlled by an Arm Controller.
 
 # Boot 
-Control Modules run /etc/init.d/rover_boot on Startup.  
+Control Modules run 
 
-To update boot script:
-
-`sudo update-rc.d rover_boot defaults`
+# References
+http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id
 
