@@ -31,4 +31,5 @@ Train NN's in Matlab, generate XML files.  Generate checksum by summing weights,
 ## Front Camera/Depth Sensor
  * Pitch/Pan mount
 
-
+# References
+http://robertcastle.com/2014/02/installing-opencv-on-a-raspberry-pi/
