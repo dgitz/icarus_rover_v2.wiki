@@ -25,6 +25,13 @@
     * [Arm Controller](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_AC)
   * Sensors
   * Actuators
+* Software
+  * Tasks
+    * Control
+      * [Master Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_MASTERNODE)
+      * [Time Master Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_TIMEMASTERNODE)  
+      * [Time Slave Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_TIMESLAVENODE)  
+  * Scripts
 * [Diagnostic](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DIAGNOSTIC)
 * [Simulation](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SIM)
 * [Troubleshooting](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_V2_TSHOOT)
