@@ -33,6 +33,8 @@
       * [Time Slave Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_TIMESLAVENODE)  
     * Diagnostics
       * [Diagnostics Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_DIAGNOSTICNODE)
+    * Communication
+      * [Network Transceiver Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_NETWORKTRANSCEIVERNODE)
   * Scripts
 * [Diagnostic](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DIAGNOSTIC)
 * [Simulation](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SIM)
