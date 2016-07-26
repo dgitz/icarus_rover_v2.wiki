@@ -9,9 +9,12 @@
 [Launch File](https://dl.dropboxusercontent.com/u/23040168/icarus_rover_v2/software/Launch/diagnostic_node.launch.txt)
 
 ## Target
+Master
 
 ## Development Branch
+ros_dev
 
 ## Purpose
+* Reads icarus_rover_v2::resource for all tasks.  Checks CPU and RAM used to compare to threshold.
 
 ## Development History
