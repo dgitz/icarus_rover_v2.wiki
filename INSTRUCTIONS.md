@@ -4,6 +4,7 @@
 1. run: df -h again.  Note the new devices (/dev/sdc1, /dev/sdc2)
 1. run: sudo umount for each new device. (sudo umount /dev/sdc1, sudo umount /dev/sdc2)
 1. run: sudo dd bs=1M if=/dev/zero of=/dev/sdc (leave off the number at the end to format the entire card)
+1. run: sync
 
 # Check status of dd
 1. run: pgrep -l '^dd$'. Note the pid given.
