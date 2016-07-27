@@ -15,6 +15,7 @@ The Control Board is based on a [Raspberry Pi 2 Model B](http://www.makershed.co
 
 # GPIO Board
 
+For more info on the GPIO Board visit: [ICARUS GPIO Board Wiki](https://github.com/dgitz/icarus_gpio_board/wiki)
 ## References
 http://www.robotshop.com/en/16-channel-servo-controller-hat-kit-raspberry-pi.html
 http://www.robotshop.com/en/raspberry-pi-gpio-shield.html
