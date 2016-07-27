@@ -8,5 +8,5 @@
 
 # Check status of dd
 1. run: pgrep -l '^dd$'. Note the pid given.
-1. run : sudo watch -n30 kill -USR1  <pid>.  (<pid> is the value noted previously.)
+1. run : sudo watch -n30 kill -USR1 "pid".  (<pid> is the value noted previously.)
 
