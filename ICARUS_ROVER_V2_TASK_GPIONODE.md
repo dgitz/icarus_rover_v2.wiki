@@ -10,7 +10,7 @@
 ## Sample Launch File
 
 ## Target
-* Control MOdule
+* Control Module
 
 ## Development Branch
 gpio_board
