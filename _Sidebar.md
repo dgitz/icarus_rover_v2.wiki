@@ -28,6 +28,8 @@
   * Actuators
 * Software
   * Tasks
+    * Board
+      * [GPIO Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_GPIONODE)
     * Control
       * [Master Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_MASTERNODE)
       * [Time Master Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_TIMEMASTERNODE)  
