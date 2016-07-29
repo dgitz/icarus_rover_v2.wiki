@@ -4,6 +4,7 @@
 
 ## Build Info
 > add_executable(gpio_node src/Board/gpio_node.cpp)
+
 > target_link_libraries(gpio_node ${catkin_LIBRARIES} ${Boost_LIBRARIES} wiringPi logger)
 
 ## Sample Launch File
