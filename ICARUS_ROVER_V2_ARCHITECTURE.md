@@ -10,8 +10,11 @@ The DeviceFile.xml has the following required tags:
 * DeviceName: The name of the Device.  If the Device has a host name defined, the DeviceName should be the host name.  The DeviceName should be unique for all devices.
 * DeviceType: What kind of Device this is.  The following types are defined:
    * ControlModule: A Raspberry PI that is capable of running ROS Indigo and communicating over IP.
+   * GPIOBoard: A FAST Robotics GPIO Board.  This Device requires a ControlModule as a parent. 
    * ComputeModule:
 * ParentDevice: What device this device is connected to.  
+* Architecture: The Processor's architecture.
+* BoardCount: How many boards are attached to this device.
 
 The following tags are optional:
 * PrimaryIP: The device's primary IP address.  This should not be a dns name, but an actual IP address.
