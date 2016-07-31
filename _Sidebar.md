@@ -7,6 +7,7 @@
 * [Theory](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_THEORY)
 * [Design Principles](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DESIGNPRINCIPLES)
 * Projects
+  * [Diagnostics GUI](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DIAGGUI)
 * Subsystems
   * [Command](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMMAND)
   * [Communications] (https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMM)
