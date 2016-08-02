@@ -85,7 +85,7 @@ There are 4 Levels of Diagnostic Scans:
   * Cycle Time: 1 Second
   * Purpose: Serves as a general Heartbeat.  This is normally performed by each Task but can be initiated remotely.
 
-1. Level 2
+1. Level 2 (Implemented on 1-Aug-2016)
   * Cycle Time: 10 Seconds
   * Purpose: Checks all variable states.  This is normally performed by each Task but can be initiated remotely.
 
