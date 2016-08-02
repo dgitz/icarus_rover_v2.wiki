@@ -32,6 +32,7 @@
     * Board
       * [GPIO Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_GPIONODE)
     * Control
+      * [Command Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2/TASK_COMMANDNODE)
       * [Master Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_MASTERNODE)
       * [Time Master Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_TIMEMASTERNODE)  
       * [Time Slave Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_TIMESLAVENODE)  
