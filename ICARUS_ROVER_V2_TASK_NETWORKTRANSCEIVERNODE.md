@@ -23,7 +23,7 @@ Converts various ROS Topics to UDP Messages:
 
 ## Development History
 1-Aug-2016
-Started working on encoding/decoding messages automatically based off message specification (xml).
+Updated software to use automatically generated udp message header.
 
 22-July-2016
 Created program.
