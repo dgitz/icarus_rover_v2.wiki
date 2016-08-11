@@ -11,11 +11,12 @@
 
 ### Serial Messages
 All Serial Messages will be structured by the following:
+
 | Byte Index | Byte Value | Description |
 |:----------:|:----------:|:--------------------------------:|
 | 0 | 0xAB | Start Delimiter |
 | 1 | Packet Length | Length of packet in bytes |
-| 2 | Packet Type | Type of Packet (enum).  See: |
+| 2 | Packet Type | Type of Packet (enum).  See |
 
 
 ### UDP Messages
