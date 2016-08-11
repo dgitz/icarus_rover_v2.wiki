@@ -15,8 +15,9 @@ All Serial Messages will be structured by the following:
 | Byte Index | Byte Value | Description |
 |:----------:|:----------:|:--------------------------------:|
 | 0 | 0xAB | Start Delimiter |
-| 1 | Packet Length | Length of packet in bytes.  The packet length at this byte index is 0 and for every byte after increments. |
+| 1 | len | Length of packet in bytes.  The packet length at this byte index is 0 and for every byte after increments. |
 | 2 | Packet Type | Type of Packet (enum).  See: |
+| len+1 | 0xCD | Stop Delimiter |
 
 
 ### UDP Messages
