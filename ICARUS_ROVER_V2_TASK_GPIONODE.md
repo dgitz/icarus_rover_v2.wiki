@@ -1,11 +1,10 @@
 # GPIO NODE
 ## Package Info
-* wiringPi (build/run)
 
 ## Build Info
 > add_executable(gpio_node src/Board/gpio_node.cpp)
 
-> target_link_libraries(gpio_node ${catkin_LIBRARIES} ${Boost_LIBRARIES} wiringPi logger)
+> target_link_libraries(gpio_node ${catkin_LIBRARIES} ${Boost_LIBRARIES} wiringPi logger serial)
 
 ## Sample Launch File
 
@@ -26,7 +25,16 @@ gpio_board
   * ANA_PortA
   * ANA_PortB
 1. The Node then sends this port configuration to the GPIO Board.
-1. When the GPIO Board is finished 
+1. When the Node is finished configuring the GPIO Board it sends a Start command to begin streaming data back.
+1. When the Node receives data on the following channels it will publish ROS Topics (with type icarus_rover_v2::pin):
+  * DigitalInput
+  * AnalogInput
+  * ForceSensorInput
+  * UltrasonicSensorInput (NOT CURRENTLY SUPPORTED)
+  * EncoderInput (NOT CURRENTLY SUPPORTED)
+1. 
+
+
 
 
 ## Development History
