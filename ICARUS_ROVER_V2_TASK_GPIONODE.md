@@ -32,10 +32,9 @@ gpio_board
   * ForceSensorInput
   * UltrasonicSensorInput (NOT CURRENTLY SUPPORTED)
   * EncoderInput (NOT CURRENTLY SUPPORTED)
-1. 
-
-
-
+1. The Node will also subscribe to the following channels:
+  * DigitalOutput
+  * PWMOutput
 
 ## Development History
 28-July-2016 DPG
