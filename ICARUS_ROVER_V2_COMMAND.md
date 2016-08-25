@@ -23,6 +23,10 @@ The Command System is responsible for telling the Rover what to do.  This includ
 
 1. Perform 360 degree turn in place.
 
+# Device Specification
+The device.xml file (LINK?) describes all the devices on the Rover and how they are connected to each other. It also describes all GPIO pins on every device.
+
+This device file also defines what POST functions a device/pin should perform.
 # Comments
  * Health monitoring
    1. CPU Temperature
