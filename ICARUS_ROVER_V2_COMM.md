@@ -8,6 +8,7 @@
 | RosMaster                    |                              | 10.0.0.111 |
 
 ## Message Specification
+[message.xml](https://github.com/dgitz/icarus_rover_v2/blob/gpio_board/src/Communication/Message%20Generation/message.xml)
 
 ### Serial Messages
 All Serial Messages will be structured by the following:
