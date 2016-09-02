@@ -33,3 +33,7 @@ Train NN's in Matlab, generate XML files.  Generate checksum by summing weights,
 
 # References
 http://robertcastle.com/2014/02/installing-opencv-on-a-raspberry-pi/
+http://docs.opencv.org/2.4/doc/tutorials/features2d/feature_flann_matcher/feature_flann_matcher.html
+http://wiki.ros.org/gspeech
+https://cloud.google.com/speech/
+http://cmusphinx.sourceforge.net/wiki/tutorialconcepts
