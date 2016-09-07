@@ -18,5 +18,7 @@ Control Modules
 gui_comm
 
 ## Purpose
-
+Provide a raw image and an processed image to ROS Nodes.  The images are defined by launch file parameters and the different parameters used to define how it is processed are taken from subscribing to ROS topics.
 ## Development History
+7-Sep-2016
+Updated task with template code.  
