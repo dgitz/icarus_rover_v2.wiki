@@ -22,3 +22,6 @@ Provide a raw image and an processed image to ROS Nodes.  The images are defined
 ## Development History
 7-Sep-2016
 Updated task with template code.  
+
+## References
+http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/canny_detector/canny_detector.html
