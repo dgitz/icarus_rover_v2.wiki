@@ -5,7 +5,7 @@
 |:----------------------------:|:----------------------------:|:----------------------------:|
 | RoverRouter1                 |  Onboard Router              |  LAN: 10.0.0.1 |
 | ControlModule1               |  ControlModule1              |  10.0.0.128 |
-| ControlModule2               |  ControlModule2              | 10.0.0.129 |
+| ControlModule2               |  ControlModule2              | 10.0.0.110 |
 | RosMaster                    |                              | 10.0.0.111 |
 
 ## Message Specification
