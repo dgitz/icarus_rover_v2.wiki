@@ -20,6 +20,10 @@ The following tags are optional:
 * PrimaryIP: The device's primary IP address.  This should not be a dns name, but an actual IP address.
 * PrimaryPort: The device's primary IP port.  If this doesn't matter set to -1.
 
+# Firmware
+Each Node will publish a /firmware topic with Major Release, Minor Release, Build Number and date of build.
+
+
 # Comments
 1. Use "core" set of topics that would be accessed by other nodes
    * Gripper1/pose
