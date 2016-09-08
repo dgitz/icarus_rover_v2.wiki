@@ -14,6 +14,6 @@
 ros_dev
 
 ## Purpose
- * Publishes amount of free RAM and idle CPU% to device/resource_available topic
+ * Publishes amount of free RAM and idle CPU% to device/resource_available topic (PID for this is = 0)
 
 ## Development History
