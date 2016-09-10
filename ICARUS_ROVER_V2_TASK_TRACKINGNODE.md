@@ -14,6 +14,9 @@
 ## Target
 Control Modules
 
+## Image Targets
+![outlet1](https://dl.dropboxusercontent.com/u/23040168/ICARUS_Rover_v2/Software/targets/outlet/outlet1.jpg)
+
 ## Development Branch
 vision
 
