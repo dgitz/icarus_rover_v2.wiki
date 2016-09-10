@@ -23,6 +23,7 @@ vision
 ## Purpose
 Tracks an object in the subscribed image topic based on a command.
 ## Development History
+10-Sep-2016 Created Task.  Started working on target tracking.
 
 ## References
 http://docs.opencv.org/2.4/doc/tutorials/features2d/feature_flann_matcher/feature_flann_matcher.html
