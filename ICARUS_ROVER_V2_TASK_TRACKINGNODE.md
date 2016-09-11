@@ -12,7 +12,7 @@
 (https://dl.dropboxusercontent.com/u/23040168/icarus_rover_v2/software/Launch/tracking_node.launch)
 
 ## Target
-Control Modules
+Compute Modules (Due to Feature Tracking OpenCV code not being able to compile on Raspberry Pi)
 
 ## Image Targets
 ![outlet1](https://dl.dropboxusercontent.com/u/23040168/ICARUS_Rover_v2/Software/targets/outlet/outlet1.jpg)
