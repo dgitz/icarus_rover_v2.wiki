@@ -12,6 +12,7 @@ The DeviceFile.xml has the following required tags:
    * ControlModule: A Raspberry PI that is capable of running ROS Indigo and communicating over IP.
    * GPIOBoard: A FAST Robotics GPIO Board.  This Device requires a ControlModule as a parent. 
    * ComputeModule:
+   * Joystick: 
 * ParentDevice: What device this device is connected to.  
 * Architecture: The Processor's architecture.
 * BoardCount: How many boards are attached to this device.
