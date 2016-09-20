@@ -40,6 +40,7 @@
       * [Diagnostics Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_DIAGNOSTICNODE)
     * Communication
       * [Network Transceiver Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_NETWORKTRANSCEIVERNODE)
+      * [Topic Mapper Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_TOPICMAPPERNODE)
     * Vision
       * [Camera Capture Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_CAMERACAPTURENODE)
       * [Tracking Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_TRACKINGNODE)
