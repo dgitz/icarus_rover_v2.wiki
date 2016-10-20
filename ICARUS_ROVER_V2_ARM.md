@@ -30,6 +30,8 @@ Requirements:
 # Simulation
 V-Rep and the ROS Interface API are used to compute the current Joint states of the Arm, along with sensor data from the environment.
 ![](https://dl.dropboxusercontent.com/u/23040168/ICARUS_Rover_v2/RobotArm/MEDIA/Simulated_Arm.png)
+This picture shows the simulation environment.  It also includes a simulated sonar sensor at the tip of the tool end, a simulated camera, a simulated spot light for the camera and a few objects in the environment.  This picture also shows the Remote Control GUI developed in Qt (works w/ Ubuntu and Android) and a ROS image_view of the simulated camera.
+
 # Suggested Components
 1. Camera: https://www.sparkfun.com/products/13873
 1. Robot Arm: LynxMotion AL5DCU-KT
