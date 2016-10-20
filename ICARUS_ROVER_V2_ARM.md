@@ -23,6 +23,9 @@ Requirements:
 * Put force sensors on gripper
 * Camera in Arm for obstacle detection
 
+# Design Concept (v2)
+![](https://dl.dropboxusercontent.com/u/23040168/ICARUS_Rover_v2/RobotArm/MEDIA/Arm_hires.png)
+
 # Suggested Components
 1. Camera: https://www.sparkfun.com/products/13873
 1. Robot Arm: LynxMotion AL5DCU-KT
