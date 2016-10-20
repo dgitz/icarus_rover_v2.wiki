@@ -27,7 +27,9 @@ Requirements:
 ![](https://dl.dropboxusercontent.com/u/23040168/ICARUS_Rover_v2/RobotArm/MEDIA/Arm_hires.png)
 [Mechanical Drawings](https://dl.dropboxusercontent.com/u/23040168/ICARUS_Rover_v2/RobotArm/MECHANICAL/RobotArmConcept_v2.pdf)
 
-
+# Simulation
+V-Rep and the ROS Interface API are used to compute the current Joint states of the Arm, along with sensor data from the environment.
+![](https://dl.dropboxusercontent.com/u/23040168/ICARUS_Rover_v2/RobotArm/MEDIA/Simulated_Arm.png)
 # Suggested Components
 1. Camera: https://www.sparkfun.com/products/13873
 1. Robot Arm: LynxMotion AL5DCU-KT
