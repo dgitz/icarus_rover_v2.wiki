@@ -25,6 +25,8 @@ Requirements:
 
 # Design Concept (v2)
 ![](https://dl.dropboxusercontent.com/u/23040168/ICARUS_Rover_v2/RobotArm/MEDIA/Arm_hires.png)
+[Mechanical Drawings](https://dl.dropboxusercontent.com/u/23040168/ICARUS_Rover_v2/RobotArm/MECHANICAL/RobotArmConcept_v2.pdf)
+
 
 # Suggested Components
 1. Camera: https://www.sparkfun.com/products/13873
