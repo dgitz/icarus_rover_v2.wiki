@@ -25,3 +25,12 @@ All Serial Messages will be structured by the following:
 
 
 ### UDP Messages
+UDP Message -> ROS Topic
+ * RemoteControl
+ * ArmControl
+
+ROS Topic -> UDP Message:
+ * icarus_rover_v2::device
+ * icarus_rover_v2::diagnostic
+ * icarus_rover_v2::resource
+
