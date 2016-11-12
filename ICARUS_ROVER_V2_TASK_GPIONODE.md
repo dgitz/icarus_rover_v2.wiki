@@ -18,6 +18,7 @@ gpio_board
 
 ## Purpose
 * Communicates with GPIO Board
+
   The Communication between the ControlModule and the GPIO Board is handled by a Serial Protocol.  The Serial Protocol uses a simple XOR checksum at the end of each message to determine if a packet was transmitted/received incorrectly.  The vast majority of packets are received correctly, one test that ran for 9 hours had 6.19 million messages transmitted/received, with a 99.9996% received correct rate.
 
 ## Theory of Operation
