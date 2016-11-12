@@ -8,7 +8,7 @@ No additional info required in package.xml file.
 > target_link_libraries(gpio_node ${catkin_LIBRARIES} ${Boost_LIBRARIES} gpio_node_process logger serialmessage resourcemonitor)
 
 ## Sample Launch File
-[Launch File](/home/robot/Dropbox/Public/ICARUS_Rover_v2/Software/Launch/network_transceiver_node.launch)
+[Launch File](https://dl.dropboxusercontent.com/u/23040168/icarus_rover_v2/software/Launch/gpio_node.launch)
 
 ## Target
 * Control Module
