@@ -4,9 +4,13 @@ No additional info required in package.xml file.
 
 ## Build Info
 > add_library(gpio_node_process src/Board/gpio_node_process.cpp)
+
 > add_library(logger util/logger.cpp)
+
 > add_library(resourcemonitor util/resourcemonitor.cpp)
+
 > add_executable(gpio_node src/Board/gpio_node.cpp)
+
 > target_link_libraries(gpio_node ${catkin_LIBRARIES} ${Boost_LIBRARIES} gpio_node_process logger serialmessage resourcemonitor)
 
 ## Sample Launch File
