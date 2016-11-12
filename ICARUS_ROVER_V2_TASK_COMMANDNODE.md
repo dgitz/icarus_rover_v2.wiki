@@ -4,46 +4,35 @@ No additional info required in package.xml file.
 
 ## Build Info
 > add_library(logger util/logger.cpp)
+
 > add_library(resourcemonitor util/resourcemonitor.cpp)
+
 > add_executable(command_node src/Control/command_node.cpp)
+
 > target_link_libraries(command_node ${catkin_LIBRARIES} ${Boost_LIBRARIES} ${roscpp_LIBRARIES} logger resourcemonitor)
 
 ## Sample Launch File
-[Launch File](https://dl.dropboxusercontent.com/u/23040168/icarus_rover_v2/software/Launch/gpio_node.launch)
+[Launch File](https://dl.dropboxusercontent.com/u/23040168/icarus_rover_v2/software/Launch/command_node.launch)
 
 ## Target
-* Control Module
+* Compute Module, run 1 instance per Robot
 
 ## Development Branch
-gpio_board
+ros_dev
 
 ## Purpose
-* Communicates with GPIO Board
-
-  The Communication between the ControlModule and the GPIO Board is handled by a Serial Protocol.  The Serial Protocol uses a simple XOR checksum at the end of each message to determine if a packet was transmitted/received incorrectly.  The vast majority of packets are received correctly, one test that ran for 9 hours had 6.19 million messages transmitted/received, with a 99.9996% received correct rate.
+1. Publishes Robot Commands.  
 
 ## Theory of Operation
-1. When the Node starts, it waits for the master node on its device to publish the icarus_rover_v2::device topic.  
-1. When the device topic is first received, it loads the information present and configures the following ports that the Device.xml file dictates:
-  * DIO_PortA
-  * DIO_PortB
-  * ANA_PortA
-  * ANA_PortB
-1. The Node then sends this port configuration to the GPIO Board.
-1. When the Node is finished configuring the GPIO Board it sends a Start command to begin streaming data back.
-1. When the Node receives data on the following channels it will publish ROS Topics (with type icarus_rover_v2::pin):
-  * DigitalInput (IN DEVELOPMENT)
-  * AnalogInput
-  * ForceSensorInput
-  * UltrasonicSensorInput (NOT CURRENTLY SUPPORTED)
-  * EncoderInput (NOT CURRENTLY SUPPORTED)
-1. The Node will also subscribe to the following channels:
-  * DigitalOutput
-  * PWMOutput
+### Command
+The Command Node publishes to the /command topic, which every other node listens to.  One example of a command is for nodes to run Diagnostics.  The Command to run Diagnostics consists of 4 Levels:
+ * Level 1:  Each Node will check to make sure it is still alive and publish with a Diagnostic with an appropriate Level (A pass would be INFO).
+ * Level 2:  Each Node will check different variables of interest.  When the check is complete, the Node will publish a diagnostic with an appropriate Level (lowest would be NOTICE for a pass).
+ * Level 3:  Each Node that has any kind of state machine logic will run the state machine's unit tests and publish a diagnostic, with an appropriate Level (lowest would be NOTICE for a pass).
+ * Level 4:  Not Currently supported.
+
+When the Node publishes a diagnostic message, if the diagnostic passes the Diagnostic Message should be DIAGNOSTIC_PASSED and if it failed should be DIAGNOSTIC_FAILED.
 
 ## Development History
 11-Nov-2016 DPG
-Added support for publishing AnalogInput/ForceInput Topcs from GPIO Board Analog Inputs.
-
-28-July-2016 DPG
-Created initial program.  Figured out build options.
+Updated documentation.
