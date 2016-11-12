@@ -6,7 +6,7 @@ No additional info required in package.xml file.
 > add_library(logger util/logger.cpp)
 > add_library(resourcemonitor util/resourcemonitor.cpp)
 > add_executable(command_node src/Control/command_node.cpp)
-> target_link_libraries(command_node ${catkin_LIBRARIES} ${Boost_LIBRARIES} ${TinyXML_LIBRARIES} ${roscpp_LIBRARIES} logger resourcemonitor)
+> target_link_libraries(command_node ${catkin_LIBRARIES} ${Boost_LIBRARIES} ${roscpp_LIBRARIES} logger resourcemonitor)
 
 ## Sample Launch File
 [Launch File](https://dl.dropboxusercontent.com/u/23040168/icarus_rover_v2/software/Launch/gpio_node.launch)
