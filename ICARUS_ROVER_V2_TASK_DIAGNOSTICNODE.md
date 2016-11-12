@@ -9,12 +9,14 @@
 [Launch File](https://dl.dropboxusercontent.com/u/23040168/icarus_rover_v2/software/Launch/diagnostic_node.launch)
 
 ## Target
-Master
+Any module, 1 instance per robot.
 
 ## Development Branch
 ros_dev
 
 ## Purpose
-* Reads icarus_rover_v2::resource for all tasks.  Checks CPU and RAM used to compare to threshold.
+* Reads icarus_rover_v2::resource for all tasks.
+* Reads icarus_rover_v2::heartbeat for all tasks.  If a heartbeat times out, publishes an icarus_rover_v2::command to topic /command to stop movement.
+* Reads free resources available on device.
 
 ## Development History
