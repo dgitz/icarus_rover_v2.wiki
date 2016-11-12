@@ -16,7 +16,7 @@ Add Build/Run dependencies for package: tf
 ros_dev
 
 ## Purpose
-
+1. Subscribe to all Joint topics and publish JointStates (Used by [robot_state_publisher node](http://wiki.ros.org/robot_state_publisher))
 
 ## Theory of Operation
 
