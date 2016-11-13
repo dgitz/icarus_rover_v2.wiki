@@ -38,6 +38,7 @@ Any pin configured as an Analog Input in the DeviceFile.xml will be converted to
 
 ### Force Sensor Input
 The Force Sensor Input is somewhat more complex.  There are several configuration options that must be set before this mode can be used.
+
 1. The appropriate Jumper on the GPIO Board must be set to Force Sensor mode.  This will place the output of the Force Sensor through a voltage divider that will then be converted to a voltage suitable for the onboard ADC.
 1. In the DeviceFile.xml, the tag ConnectedDevice must be entered into each pin that is desired to be used as a Force Sensor.  The device in this tag must have a separate entry in the DeviceFile.xml with its name, type and parent.  Additionally the SensorCount for this module must be set as well.
 1. A Specification File must be created for every unique sensor.  An example of this file can be located here: [ForceSensor example specification](https://dl.dropboxusercontent.com/u/23040168/icarus_rover_v2/software/sensors/ForceSensor/ForceSensor1.csv)
