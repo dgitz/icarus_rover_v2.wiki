@@ -33,6 +33,7 @@
       * [Arm Controller Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_ARMCONTROLLERNODE)
       * [Command Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_COMMANDNODE)
       * [Master Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_MASTERNODE)
+      * [IO Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_IONODE)
     * Timing
       * [Time Master Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_TIMEMASTERNODE)  
       * [Time Slave Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_TIMESLAVENODE)  
