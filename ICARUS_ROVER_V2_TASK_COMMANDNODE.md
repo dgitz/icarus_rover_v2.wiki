@@ -25,7 +25,13 @@ ros_dev
 
 ## Theory of Operation
 ### Command
-The Command Node publishes to the /command topic, which every other node listens to.  One example of a command is for nodes to run Diagnostics.  The Command to run Diagnostics consists of 4 Levels:
+The Command Node publishes to the /command topic, which every other node listens to.  The following Commands are defined:
+
+#### Arm/Disarm
+The Command to Arm/Disarm originates from the command_node.  The node listens to other topics with the name ready_to_arm.  
+
+#### Diagnostic
+The Command to run Diagnostics consists of 4 Levels:
  * Level 1:  Each Node will check to make sure it is still alive and publish with a Diagnostic with an appropriate Level (A pass would be INFO).
  * Level 2:  Each Node will check different variables of interest.  When the check is complete, the Node will publish a diagnostic with an appropriate Level (lowest would be NOTICE for a pass).
  * Level 3:  Each Node that has any kind of state machine logic will run the state machine's unit tests and publish a diagnostic, with an appropriate Level (lowest would be NOTICE for a pass).
