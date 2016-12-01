@@ -18,7 +18,22 @@ Control Modules
 vision
 
 ## Purpose
-Provide a raw image and an processed image to ROS Nodes.  The images are defined by launch file parameters and the different parameters used to define how it is processed are taken from subscribing to ROS topics.
+This node has multilpe modes of operation:
+### capture
+Uses openCV to capture a video stream from a specified video device.
+
+### resample
+Reads a image topic and converts to a specified image size.  The following image encodings are currently supported:
+- rgb8 : Standard image encoding for color cameras.
+- 32FC1 : image encoding for a depth image.
+
+Multiple images of different types and desired resolutions can be read.  In the launch file, each image that needs to be resampled requires the following config parameters:
+- image_topic<x>
+- image_encoding<x>
+- image_width<x>
+- image_height<x>
+
+Where <x> is an id that starts at 1 and increments for each new image.
 ## Development History
 7-Sep-2016
 Updated task with template code.  
