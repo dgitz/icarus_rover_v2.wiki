@@ -19,6 +19,7 @@ Monitors external camera tasks.  Reads process name by config param: "task_param
  * Reads process resource usage and publishes
  * While process is active reports nominal diagnostic, if process dies reports an error
  * Publishes a periodic heartbeat for each of these external processes.
+
 ## Development History
 30-Nov-2016
 Updated Software and documentation.
