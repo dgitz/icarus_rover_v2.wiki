@@ -31,6 +31,7 @@ ros_dev
 1. The Node creates a Publisher for DigitalInput pins and a Subscriber to any DigitalOutput pins.
 
 The list of currently supported Modules is:
+
 1. ControlModule (i.e. Raspberry Pi)
   * For the ControlModule, the maximum update of the on-board GPIO pins (using the Linux filesystem method for writing/reading pins) is approximately 3 kHz.
 
