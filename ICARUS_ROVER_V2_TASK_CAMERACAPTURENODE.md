@@ -35,6 +35,8 @@ Multiple images of different types and desired resolutions can be read.  In the 
 
 Where <x> is an id that starts at 1 and increments for each new image.
 ## Development History
+1-Dec-2016 DPG 
+Add documentation for resampling.
 7-Sep-2016
 Updated task with template code.  
 8-Sep-2016
