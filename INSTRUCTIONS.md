@@ -17,3 +17,9 @@
 1. run: sudo dd bs=1M if=/dev/sdc of=image_name.img (where /dev/sdc is the name of the device)
 1. run: sync
 
+# Train new images/categories
+1. Get a bunch of images (at least 100) of each category and place in /home/robot/config/learning/categories/<x>, where <x> is each category name
+2. run: cd ~/other_packages/tensorflow/tensorflow/examples/ && python examples/image_retraining/retrain --image_dir /home/robot/config/learning/categories  
+  -> This will start with the Inception v3 model and add in these new images/categories
+  -> The output model and labels will be at /tmp/output_graph.pb and output_labels.txt, respectively
+3. run: tensorboard --logdir /tmp/retrain_logs and open Firefox, and navigate to http://127.0.0.1:6006
