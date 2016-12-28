@@ -2,7 +2,7 @@
 Every Device on the robot is defined in the DeviceFile.xml file.  For information on this configuration, see: [Device Configuration](https://github.com/dgitz/eROS/wiki/DEVICE_CONFIGURATION)
 
 Devices are connected to each other on a robot.  A Sample Architecture is depicted below:
-![](https://www.dropbox.com/s/9csz8102s1342bx/ComputingArchitecture.png)
+![](https://www.dropbox.com/s/b9b411divt4onwm/Map3.png?dl=0)
 
 
 # Comments
