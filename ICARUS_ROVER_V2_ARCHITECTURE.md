@@ -1,7 +1,7 @@
 # Architecture
 Every Device on the robot is defined in the DeviceFile.xml file.  For information on this configuration, see: [Device Configuration](https://github.com/dgitz/eROS/wiki/DEVICE_CONFIGURATION)
 
-Devices are connected to each other on a robot.  A Sample Architecture is depicted below:
+This document only covers that are specifically used for computing/control  These devices are connected to each other on a robot.  A Sample Architecture is depicted below:
 ![](https://github.com/dgitz/icarus_rover_v2/blob/ros_dev/media/Configuration/ComputingArchitecture.png)
 
 The Rover's Architecture is designed to be as scalable as possible, to support a wide array of I/O and computing profiles.  The following Devices are used on the Rover to provide computation and control:
