@@ -29,7 +29,7 @@
 * Software
   * Tasks
     * Board
-      * [GPIO Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_GPIONODE)
+      * [GPIO Node (Obsolete)](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_GPIONODE)
     * Control
       * [Arm Controller Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_ARMCONTROLLERNODE)
       * [Command Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_COMMANDNODE)
