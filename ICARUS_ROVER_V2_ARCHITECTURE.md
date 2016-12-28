@@ -1,10 +1,8 @@
-# Manager
-Each Module will run a task <HOSTNAME>_manager that is responsible for;
-* Reading the DeviceFile.xml
-* Publishing Diagnostics messages concerning the CPU/RAM usage of the Module.
+# Architecture
+Every Device on the robot is defined in the DeviceFile.xml file.  For information on this configuration, see: [Device Configuration](https://github.com/dgitz/eROS/wiki/DEVICE_CONFIGURATION)
 
-# Firmware
-Each Node will publish a /firmware topic with Major Release, Minor Release, Build Number and date of build.
+Devices are connected to each other on a robot.  A Sample Architecture is depicted below:
+![](https://www.dropbox.com/s/9csz8102s1342bx/ComputingArchitecture.png?dl=0)
 
 
 # Comments
