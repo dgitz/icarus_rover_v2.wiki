@@ -56,6 +56,21 @@ http://hackaday.com/2016/04/29/connect-all-your-iot-through-your-pi-3/
 * Safety pins, grounded to Chassis
 * Power-On Self-Test (POST)
 
+
+
+
+# Comments
+1. Use "core" set of topics that would be accessed by other nodes
+   * Gripper1/pose
+   * Gripper1/health
+   * Gripper1/joint1/pose
+   * ...
+   * Gripper1/core/command: Used to command gripper to do something and/or perform an action.
+1. Have a personality, i.e. moods:
+   * Perform actions based on highest mood (or combination)
+   * Could be like: 
+     * Happiness = 0.9, Confusion = 0.05, Sadness = 0.3, etc.
+
 # Other Suggested Components
 1. Scanning LIDAR: Robotshop RPILIDAR RB-Rpk-01
 1. Sparkfun Cable Carrier ROB-13207
