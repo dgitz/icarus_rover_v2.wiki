@@ -8,13 +8,13 @@ The Rover's Architecture is designed to be as scalable as possible, to support a
 
 ## Compute Modules
 For more information on the Compute Modules, see: [link](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMPUTEMODULE)
-In short, a Compute Module is a high-performance Linux-based SBC that uses ROS.  A ComputeModule can be used for resource-intensive tasks, such as image processing and deep learning, and/or used as a primary brain on the Rover.
+In short, a Compute Module is a high-performance Linux-based SBC that uses ROS.  A ComputeModule can be used for resource-intensive tasks, such as image processing and deep learning, and/or used as a primary brain on the Rover.  All Nodes that run on a Compute Module will be in the same namespace as the Device's hostname.
 
 Max Number: Limited to availability of network connection/space/power.
 
 ## Control Modules (Raspberry Pi)
 For more information on the Control Modules, see: [link](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_CONTROLMODULE)
-A ControlModule is a lower-level computer than a Compute Module.  It is used to control the Hats/Capes directly connected to it, communicate with the Arduino Boards that are connected to it and provide some low amount of computing power to perform lighter-weight image processing tasks.
+A ControlModule is a lower-level computer than a Compute Module.  It is used to control the Hats/Capes directly connected to it, communicate with the Arduino Boards that are connected to it and provide some low amount of computing power to perform lighter-weight image processing tasks.  All Nodes that run on a Control Module will be in the same namespace as the Device's hostname.
 
 Max Number: Limited to availability of network connection/space/power.
 
