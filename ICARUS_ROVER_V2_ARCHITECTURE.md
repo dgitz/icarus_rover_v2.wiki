@@ -10,18 +10,28 @@ The Rover's Architecture is designed to be as scalable as possible, to support a
 For more information on the Compute Modules, see: [link](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMPUTEMODULE)
 In short, a Compute Module is a high-performance Linux-based SBC that uses ROS.  A ComputeModule can be used for resource-intensive tasks, such as image processing and deep learning, and/or used as a primary brain on the Rover.
 
+Max Number: Limited to availability of network connection/space/power.
+
 ## Control Modules (Raspberry Pi)
 For more information on the Control Modules, see: [link](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_CONTROLMODULE)
 A ControlModule is a lower-level computer than a Compute Module.  It is used to control the Hats/Capes directly connected to it, communicate with the Arduino Boards that are connected to it and provide some low amount of computing power to perform lighter-weight image processing tasks.
 
+Max Number: Limited to availability of network connection/space/power.
+
 ## Raspberry Pi Hats/Capes
 Officially there is a distinction between Hats and Capes, however these terms will be used interchangeably in this project and refer to any expansion board installed on top of a ControlModule.  These boards servo to provide convenient access to different GPIO options for the Rover.  At least 1 Terminal Block Hat/Cape should be used on each ControlModule.  It is assumed that they have no intelligence on their own, as these are COTS components with minimal modification available.
 
+Max Number: 4 per ControlModule This is purely a physical requirement, nothing in software requires this limit.
+
 ## Arduino Boards
-Arduino Boards are used solely to communicate and direct their corresponding Shields.  It is assumed that their inherent functionality is minimal.  Indeed, the goal of the ArduinoBoard is to act as transparently as possible, to allow a ROS device to control Outputs and read Inputs from their connected Shields.
+Arduino Boards are used solely to communicate and direct their corresponding Shields.  It is assumed that their inherent functionality is minimal.  Indeed, the goal of the ArduinoBoard is to act as transparently as possible, to allow a ROS device to control Outputs and read Inputs from their connected Shields. 
+
+Max Number: 4 per ControlModule.  This is determined fro the USB availability on a ControlModule.  
 
 ## Arduino Shields
 Arduino Shields are the lowest level of computation power.  At least 1 Terminal Block Shield should be used on each ArduinoBoard. It is assumed that they have no intelligence on their own, as these are COTS components with minimal modification available.
+
+Max Number: 8 Shields per ArduinoBoard.  This is a physical and a software requirement, as the current software only supports 8 Shields.
 
 # Device Requirements
 * DeviceName: Every Device is required to have an unique DeviceName.  This Name must be unique across the entire Robot.  Assuming that the network traffic is segragated between different Rovers, if 2 identical Rovers are built then the same DeviceNames can be used on both.
