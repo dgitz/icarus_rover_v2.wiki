@@ -1,24 +1,18 @@
-# Control Module
+# ControlModule
 
-The ICARUS System is controlled by multiple _Control Modules_.  Each Control Module consists of:
-* Control Board
-* [GPIO Board](https://github.com/dgitz/icarus_gpio_board/wiki)
+The ICARUS System is controlled by multiple _ControlModules_.
+The ControlModule is based on a [Raspberry Pi 2 Model B](http://www.makershed.com/products/raspberry-pi-2).  The ControlModule communicates over Ethernet to other ControlModules and ComputeModules.  
 
-# Control Board
+The purpose of the ControlModule is to communicate and direct the ArduinoBoards that are connected to it, which are the primary source of all Input/Output for the Robot.  More information about the ArduinoBoards used can be found here: [link](https://github.com/dgitz/arduino_board/wiki)  Additionally standard Raspberry Pi Hats/Capes may be connected to the ControlModule as well.
 
-The Control Board is based on a [Raspberry Pi 2 Model B](http://www.makershed.com/products/raspberry-pi-2).  The Control Board communicates over Ethernet to other Control Boards.  
+
 
 ## Requirements
 
 * 4 USB Ports
 * Ethernet Port
 
-# GPIO Board
-
-For more info on the GPIO Board visit: [ICARUS GPIO Board Wiki](https://github.com/dgitz/icarus_gpio_board/wiki)
-
-## Requirements
-Note: These Requirements are still under development and are subject to change.
+As the ControlModules are the primary connection to all I/O on the Robot, here are the current I/O requirements.  These Requirements are still under development and are subject to change.
 
 | I/O                 | Drive Base | Power Controller | Lift Controller [1] | Arm Controller [2] |
 |---------------------|:----------:|:----------------:|:-------------------:|:------------------:|
@@ -33,10 +27,6 @@ Note: These Requirements are still under development and are subject to change.
 |UART Ports           |    ?       |        ?         |      ?              |        ?           |
 |I2C Ports            |    ?       |        ?         |      ?              |        ?           |
 |SPI Ports            |    ?       |        ?         |      ?              |        ?           |
-
-[1] A GPIO Board with all this I/O is probably not feasible.  As such, the Lift Controller can be split into 2 Lift Controllers, or 2 GPIO Boards may be stacked onto 1 Lift Controller Board.
-
-[2] There will eventually be 2 or more Arms on the ICARUS Rover.  Each one will be controlled by an Arm Controller.
 
 # Boot 
 Control Modules run ~/scripts/rover_boot after the network interfaces come up.
