@@ -54,4 +54,6 @@ Each Shield will have a pre-determined ID, primarily due to the common bus commu
 
 If a shield does not use a bus communication technique (i.e. directly uses the GPIO ports) a convenient ID should still be assigned.
 
+Due to the nature of the Serial communication messages between the ControlModule and ArduinoBoards, a Shield ID 0 will be used to specify any I/O that are directly used on the ArduinoBoard (without connecting to an actual Arduino Shield).
+
    
