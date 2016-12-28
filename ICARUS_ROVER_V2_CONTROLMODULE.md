@@ -14,7 +14,7 @@ The purpose of the ControlModule is to communicate and direct the ArduinoBoards 
 
 As the ControlModules are the primary connection to all I/O on the Robot, here are the current I/O requirements.  These Requirements are still under development and are subject to change.
 
-| I/O                 | Drive Base | Power Controller | Lift Controller [1] | Arm Controller [2] |
+| I/O                 | Drive Base | Power Controller | Lift Controller     | Arm Controller     |
 |---------------------|:----------:|:----------------:|:-------------------:|:------------------:|
 |Force Sensor Input   | 0          |        0         |      4              |        2           | 
 |Analog Input         | 0          |        0         |      0              |        0           | 
