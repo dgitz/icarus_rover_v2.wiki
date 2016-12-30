@@ -21,7 +21,7 @@ No additional info required in package.xml file.
  * 'require_pps_to_start': Not currently supported.
 
 ### Unique Launch Parameters
- * 'ready_to_arm_topicx': Topics of type std_msgs::Bool.  As many of these as desired can be entered here, with x starting at 1.
+ * 'ready_to_arm_topicx': Topics of type std_msgs::Bool.  As many of these as desired can be entered here, with x starting at 1 and incrementing for each additional topic.
  * 'user_armcommand_topic': Topic of type: std_msgs::UInt8.  Topic to listen to to control Arm/Disarm state. 
 
 ## Target
