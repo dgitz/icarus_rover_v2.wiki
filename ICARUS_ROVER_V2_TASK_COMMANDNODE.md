@@ -50,5 +50,6 @@ When the Node publishes a diagnostic message, if the diagnostic passes the Diagn
 ## Development History
 31-Dec-2016 DPG
 Updated documentation.
+
 11-Nov-2016 DPG
 Updated documentation.
