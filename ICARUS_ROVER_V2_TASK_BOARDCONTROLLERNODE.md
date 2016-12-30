@@ -3,7 +3,6 @@
 No additional info required in package.xml file.
 
 ## Build Info
-
 ```
 add_library(logger util/logger.cpp)
 add_library(serialmessage util/serialmessage.cpp)
@@ -14,7 +13,6 @@ add_executable(boardcontroller_node src/Board/boardcontroller_node.cpp)
 target_link_libraries(boardcontroller_node ${catkin_LIBRARIES} ${Boost_LIBRARIES} boardcontroller_node_process logger serialmessage resourcemonitor)
 catkin_add_gtest(test_boardcontroller_node_process src/Board/unit_tests/test_boardcontroller_node_process.cpp)
 ```
-
 ## Sample Launch File
 [Launch File](https://github.com/dgitz/icarus_rover_v2/blob/ros_dev/src/Control/sample_launch/command_node.launch)
 
