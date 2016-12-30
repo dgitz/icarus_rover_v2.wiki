@@ -34,6 +34,11 @@ ros_dev
 ## Purpose
 1. Communicates with connected ArduinoBoards.  
 
+## Theory of Operation
+### Initialization
+1. The node will read all currently available /dev/tty* and /dev/ttyUSB ports and start a thread for each port.  If the port sends a Serial message encoded appropriately (link?) (implying that a valid ArduinBoard is connected to this port), a new boardprocess will be started.  If the port doesn't send this message after 5 seconds, the port will be closed and the thread stopped.  As such, multiple ArduinoBoards can be connected to this Module and a new boardprocess will be created for each one.
+1. The node and each boardprocess/ArduinoBoard will run their state machine logic to configure the ArduinoBoard.  When the initialization process is complete for all connected ArduinoBoards, the Node will change its state to RUNNING and ready_to_arm to true.
+
 ## Development History
 31-Dec-2016 DPG
 Updated documentation.
