@@ -48,5 +48,7 @@ The Command to run Diagnostics consists of 4 Levels:
 When the Node publishes a diagnostic message, if the diagnostic passes the Diagnostic Message should be DIAGNOSTIC_PASSED and if it failed should be DIAGNOSTIC_FAILED.
 
 ## Development History
+31-Dec-2016 DPG
+Updated documentation.
 11-Nov-2016 DPG
 Updated documentation.
