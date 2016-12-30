@@ -3,14 +3,12 @@
 No additional info required in package.xml file.
 
 ## Build Info
-> add_library(logger util/logger.cpp)
-
-> add_library(resourcemonitor util/resourcemonitor.cpp)
-
-> add_executable(command_node src/Control/command_node.cpp)
-
-> target_link_libraries(command_node ${catkin_LIBRARIES} ${Boost_LIBRARIES} ${roscpp_LIBRARIES} logger resourcemonitor)
-
+```
+add_library(logger util/logger.cpp)
+add_library(resourcemonitor util/resourcemonitor.cpp)
+add_executable(command_node src/Control/command_node.cpp)
+target_link_libraries(command_node ${catkin_LIBRARIES} ${Boost_LIBRARIES} ${roscpp_LIBRARIES} logger resourcemonitor)
+```
 ## Sample Launch File
 [Launch File](https://github.com/dgitz/icarus_rover_v2/blob/ros_dev/src/Control/sample_launch/command_node.launch)
 
