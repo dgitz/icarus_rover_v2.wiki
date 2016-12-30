@@ -17,7 +17,7 @@ No additional info required in package.xml file.
 ### Common Launch Parameters
  *  'loop_rate': Cycle rate of Medium Rate Code, in Hz.  Fast and VeryFast Rate Codes are multiplied by 10 and 100 respectively, while Slow and VerySlow Rate Codes are divided by 10 and 100 respectively. Default is 50.  
  * 'verbosity_level': Mininum logger level to report.  Possible Options are:
-  'DEBUG,INFO,NOTICE,WARN,ERROR,FATAL'.  Default Value is: OPTION
+  'DEBUG,INFO,NOTICE,WARN,ERROR,FATAL'.  Default Value is: DEBUG
  * 'require_pps_to_start': Not currently supported.
 
 ### Unique Launch Parameters
