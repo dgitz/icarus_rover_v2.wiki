@@ -12,7 +12,17 @@ No additional info required in package.xml file.
 > target_link_libraries(command_node ${catkin_LIBRARIES} ${Boost_LIBRARIES} ${roscpp_LIBRARIES} logger resourcemonitor)
 
 ## Sample Launch File
-[Launch File](https://dl.dropboxusercontent.com/u/23040168/icarus_rover_v2/software/Launch/command_node.launch)
+[Launch File](https://github.com/dgitz/icarus_rover_v2/blob/ros_dev/src/Control/sample_launch/command_node.launch)
+
+### Common Launch Parameters
+ *  'loop_rate': Cycle rate of Medium Rate Code, in Hz.  Fast and VeryFast Rate Codes are multiplied by 10 and 100 respectively, while Slow and VerySlow Rate Codes are divided by 10 and 100 respectively. Default is 50.  
+ * 'verbosity_level': Mininum logger level to report.  Possible Options are:
+  'DEBUG,INFO,NOTICE,WARN,ERROR,FATAL'.  Default Value is: OPTION
+ * 'require_pps_to_start': Not currently supported.
+
+### Unique Launch Parameters
+ * 'ready_to_arm_topic<x>': Topics of type std_msgs::Bool.  As many of these as desired can be entered here, with x starting at 1.
+ * 'user_armcommand_topic': Topic of type: std_msgs::UInt8.  Topic to listen to to control Arm/Disarm state. 
 
 ## Target
 * Compute Module, run 1 instance per Robot
