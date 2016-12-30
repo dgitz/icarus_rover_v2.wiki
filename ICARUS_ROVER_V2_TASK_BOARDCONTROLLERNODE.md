@@ -4,12 +4,7 @@ No additional info required in package.xml file.
 
 ## Build Info
 
-```javascript
-var s = "JavaScript syntax highlighting";
-alert(s);
-```
-
-add_library(logger util/logger.cpp)
+```add_library(logger util/logger.cpp)
 add_library(serialmessage util/serialmessage.cpp)
 add_library(resourcemonitor util/resourcemonitor.cpp)
 add_library(boardcontroller_node_process src/Board/boardcontroller_node_process.cpp)
