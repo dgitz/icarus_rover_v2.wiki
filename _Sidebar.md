@@ -45,7 +45,7 @@
       * [TF Helper Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_TFHELPERNODE)
     * Communication
       * [Network Transceiver Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_NETWORKTRANSCEIVERNODE)
-      * [Topic Mapper Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_TOPICREMAPPERNODE)
+      * [Topic Remapper Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_TOPICREMAPPERNODE)
       * [Speaker Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_SPEAKERNODE)
     * Vision
       * [Camera Capture Node](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_CAMERACAPTURENODE)
