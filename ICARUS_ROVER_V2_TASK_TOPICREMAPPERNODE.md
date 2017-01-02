@@ -14,7 +14,7 @@ target_link_libraries(boardcontroller_node ${catkin_LIBRARIES} ${Boost_LIBRARIES
 catkin_add_gtest(test_boardcontroller_node_process src/Board/unit_tests/test_boardcontroller_node_process.cpp)
 ```
 ## Sample Launch File
-[Launch File](https://github.com/dgitz/icarus_rover_v2/blob/ros_dev/src/Board/sample_launch/boardcontroller_node.launch)
+[Launch File](https://github.com/dgitz/icarus_rover_v2/blob/ros_dev/src/Communication/sample_launch/topicremapper_node.launch)
 
 ### Common Launch Parameters
  *  'loop_rate': Cycle rate of Medium Rate Code, in Hz.  Fast and VeryFast Rate Codes are multiplied by 10 and 100 respectively, while Slow and VerySlow Rate Codes are divided by 10 and 100 respectively. Default is 50.  
@@ -25,19 +25,48 @@ catkin_add_gtest(test_boardcontroller_node_process src/Board/unit_tests/test_boa
 ### Unique Launch Parameters
 None
 
+## Topic Map Configuration
+[Sample TopicMap.xml file](https://github.com/dgitz/icarus_rover_v2/blob/ros_dev/sample_config/TopicMap.xml)
+The TopicMap.xml file lists all the different Topic maps that are desired.  
+A TopicMap consists of an InputChannel and an OutputChannel.  Each Channel requires a Topic and a Topic Type.  Additionally each Channel requires unique configuration items.  For the InputChannel these are:
+* Common Parameters:
+  * Index: Array Index of value, starting at 0
+* sensor_msgs/Joy
+  * Name: axis
+    * MinValue: The Minimum Value this can take.  For "axis", the default is -1.0
+    * MaxValue: The Maximum Value this can take.  For "axis", the default is 1.0
+  * button
+
+And for the OutputChannel:
+* Common Parameters:
+  * BoardID: The ID of the ArduinoBoard that is connected to the module specified in the OutputChannel Topic.
+  * ShieldID: The ID of the Shield connected to this ArduinoBoard
+  * PinNumber: The Pin Number on this Shield.  
+  * Function: The Pin Function.
+* icarus_rover_v2/pin
+  * PWMOutput
+    * MaxValue: The Maximum value the output will be scaled to.
+    * MinValue: The Minimum value the output will be scaled to.
+    * NeutralValue: The Neutral Value the output will be scaled to, and what the output will be when it is within the deadband.
+    * Deadband: A percentage of the output value, centered on the NeutralValue.
+  * PWMOutput-NonActuator
+    * Configuration for this is identical to PWMOutput, but the output will be used even when the Robot is in the DISARMED state.
+  * DigitalOutput
+  * DigitalOutput-NonActuator
+
 ## Target
-* ComputeModule or ControlModule, run 1 instance per Module with at least 1 connected [ArduinoBoard](https://github.com/dgitz/arduino_board/wiki).
+* ComputeModule or ControlModule, run 1 instance per robot.
 
 ## Development Branch
 ros_dev
 
 ## Purpose
-1. Communicates with connected ArduinoBoards.  
+1. Maps topics from sensor_msgs/Joy to icarus_rover_v2/pin
 
 ## Theory of Operation
-### Initialization
-1. The node will read all currently available /dev/tty* and /dev/ttyUSB ports and start a thread for each port.  If the port sends a Serial message encoded appropriately (link?) (implying that a valid ArduinBoard is connected to this port), a new boardprocess will be started.  If the port doesn't send this message after 5 seconds, the port will be closed and the thread stopped.  As such, multiple ArduinoBoards can be connected to this Module and a new boardprocess will be created for each one.
-1. The node and each boardprocess/ArduinoBoard will run their state machine logic to configure the ArduinoBoard.  When the initialization process is complete for all connected ArduinoBoards, the Node will change its state to RUNNING and ready_to_arm to true.
+1. Reads all TopicMaps from /home/robot/config/TopicMap.xml
+1. Creates all ros Publishers, Subscribers and initializes all Callbacks for each relevant Topic.
+1. While Running, listens to the different InputChannels.  When an InputChannel is received, scales the input value to match the requested Output scaling and publishes to the OutputChannel Topic.
 
 ## Development History
 2-Jan-2017 DPG
