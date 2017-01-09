@@ -60,10 +60,13 @@ Where <x> is an id that starts at 1 and increments for each new image.
 ## Development History
 8-Jan-2017 DPG
 Added image storage mode.  Updated documentation.
+
 1-Dec-2016 DPG 
 Add documentation for resampling.
+
 7-Sep-2016
 Updated task with template code.  
+
 8-Sep-2016
 Put in edge detector.
 
