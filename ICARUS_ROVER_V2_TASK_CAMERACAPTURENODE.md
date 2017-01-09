@@ -9,7 +9,7 @@
 
 ## Sample Launch File
 [Launch File]
-(https://dl.dropboxusercontent.com/u/23040168/icarus_rover_v2/software/Launch/cameracapture_node.launch)
+(https://github.com/dgitz/icarus_rover_v2/blob/ros_dev/src/Vision/sample_node.launch/cameracapture_node.launch)
 
 ## Target
 Control Modules
