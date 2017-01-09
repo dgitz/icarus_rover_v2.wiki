@@ -6,6 +6,7 @@
 * Add cv_bridge to: find_package(catkin REQUIRED COMPONENTS)...
 * Add ${OpenCV_INCLUDE_DIRS} to: include_directories(...)
 
+```
 find_package(OpenCV)
 
 add_library(logger util/logger.cpp)
