@@ -19,7 +19,11 @@
 
 # Train new images/categories
 1. Get a bunch of images (at least 100) of each category and place in /home/robot/config/learning/categories/<x>, where <x> is each category name
-2. run: cd ~/other_packages/tensorflow/tensorflow/examples/ && python examples/image_retraining/retrain --image_dir /home/robot/config/learning/categories  
+2. run: 
+```
+cd ~/other_packages/tensorflow/tensorflow/examples/ 
+python image_retraining/retrain.py --random_crop 5 --random_scale 5 --random_brightness 5 --validation_batch_size -1 --image_dir /home/robot/config/targets/train/
+```
   -> This will start with the Inception v3 model and add in these new images/categories
   -> The output model and labels will be at /tmp/output_graph.pb and output_labels.txt, respectively
 3. run: tensorboard --logdir /tmp/retrain_logs and open Firefox, and navigate to http://127.0.0.1:6006
