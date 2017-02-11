@@ -17,6 +17,7 @@
   * [Rover Lift](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ROVERLIFT)
   * [Robot Arm](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ARM)
   * [Power System](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_POWER)
+  * [Pose](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_POSE)
 * Components
   * [Compute Modules](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMPUTEMODULE)
     * [Robot Computer](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_RC)
