@@ -24,9 +24,8 @@
 cd ~/other_packages/tensorflow/tensorflow/examples/ 
 python image_retraining/retrain.py --random_crop 5 --random_scale 5 --random_brightness 5 --validation_batch_size -1 --image_dir /home/robot/targets/train/ --model_dir /home/robot/config/
 ```
-
-  -> This will start with the Inception v3 model and add in these new images/categories
-  -> The output model and labels will be at /tmp/output_graph.pb and output_labels.txt, respectively
+ * This will start with the Inception v3 model and add in these new images/categories
+ * The output model and labels will be at /tmp/output_graph.pb and output_labels.txt, respectively
 
 3. run: 
 ```
