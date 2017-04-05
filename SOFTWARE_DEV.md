@@ -7,10 +7,10 @@ If the parameter "require_pps_to_start" is set to "true", the node will not run 
 Pulse Per Second.  The topic "/pps" is a 1 Hz signal that any node can listen to.  
 
 ## Timed Loops
- * Fast Loop: 50 Hz
+ * Very Fast Loop: 1000 Hz
+ * Fast Loop: 100 Hz
  * Medium Loop: 10 Hz
  * Slow Loop: 1 Hz
-    * Resource Check (CPU / RAM)
  * Very Slow Loop: 0.1 Hz
 
 # Resources Used
