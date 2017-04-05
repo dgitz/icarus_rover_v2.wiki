@@ -11,7 +11,7 @@
   * [Image Classifier](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SCENARIO_IMAGECLASSIFIER)
 * Subsystems
   * [Command](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMMAND)
-  * [Communications] (https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMM)
+  * [Communications](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMM)
   * [Drive Base](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DRIVEBASE)
   * [Sensor Array](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SENSOR_ARRAY)
   * [Rover Lift](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ROVERLIFT)
