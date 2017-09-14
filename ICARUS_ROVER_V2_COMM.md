@@ -11,26 +11,23 @@
 ## Message Specification
 [message.xml](https://github.com/dgitz/icarus_rover_v2/blob/gpio_board/src/Communication/Message%20Generation/message.xml)
 
-### Serial Messages
-All Serial Messages will be structured by the following:
+### SPI Messages
+There are currently 2 types of SPI messages: Query and Command.
 
+#### SPI:Query
+>>> Master Output
 | Byte Index | Byte Value | Description |
 |:----------:|:----------:|:--------------------------------:|
 | 0 | 0xAB | Start Delimiter |
-| 1 | Packet Type | Type of Packet (enum).  See: Not included in Checksum|
-| 2 | len | Length of packet in bytes.  The packet length at this byte index is 0 and for every byte after increments. Not included in Checksum|
-| 3->len | Packet Data | Packet Data.  See: |
-| len+1 | Checksum | 
+| 1 | Packet Type | Type of Packet (enum). |
+| 2-15 | 0 | Push out zero's so Slave can push data out.
 
+>>> Slave Output
+| Byte Index | Byte Value | Description |
+|:----------:|:----------:|:--------------------------------:|
+| 0 | 'a' | Acknowledge byte.  Used to sync up master. |
+| 1-12 | Packet Data | Packet Data. |
+| 13 | Checksum | XOR Checksum |
 
-
-### UDP Messages
-UDP Message -> ROS Topic
- * RemoteControl
- * ArmControl
-
-ROS Topic -> UDP Message:
- * icarus_rover_v2::device
- * icarus_rover_v2::diagnostic
- * icarus_rover_v2::resource
-
+#### SPI:Command
+Not Currently Supported
