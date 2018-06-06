@@ -1,23 +1,16 @@
-* [Home](https://github.com/dgitz/icarus_rover_v2/wiki)
 * [Instructions-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/INSTRUCTIONS)
 * [Operation-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/OPERATION)
 * [Software Dev-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/SOFTWARE_DEV)
-* [Rover Concept](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_CONCEPT)
-* [Brainstorm](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_BRAINSTORM)
 * [Architecture-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ARCHITECTaURE)
 * [Theory-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_THEORY)
-* [Design Reference](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DESIGNREFERENCE)
 * Scenarios-UPDATE
   * [Image Classifier-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SCENARIO_IMAGECLASSIFIER)
 * Subsystems
   * [Command-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMMAND)
   * [Communications-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMM)
-  * [Drive Base](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DRIVEBASE)
-  * [Sensor Array-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SENSOR_ARRAY)
   * [Bucket-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_BUCKET)
   * [Power System-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_POWER)
   * [Pose-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_POSE)
-  * [Frame](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_FRAME)
 * Components
   * [Compute Modules-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMPUTEMODULE)
     * [Robot Computer-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_RC)
