@@ -1,5 +1,4 @@
-#Summary
-
+# Summary
 The frame for this Robot is designed to be as easy to fabricate as possible.  The frame is largely comprised of .5" square AL tubing, 3D printed brackets, COTS Hardware and Lasered Acrylic plates.  I am fortunate to have a Makerspace available to me that I can use to Laser cut Acrylic plastic for different mounting options, although all this work could be done with a drill press and bandsaw.
 
 The main fabrication tools that are required are: 
