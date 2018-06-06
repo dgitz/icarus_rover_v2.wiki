@@ -4,7 +4,7 @@
 * [Software Dev-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/SOFTWARE_DEV)
 * [Rover Concept](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_CONCEPT)
 * [Brainstorm](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_BRAINSTORM)
-* [Architecture-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ARCHITECTURE)
+* [Architecture-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ARCHITECTaURE)
 * [Theory-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_THEORY)
 * [Design Reference](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DESIGNREFERENCE)
 * Scenarios-UPDATE
