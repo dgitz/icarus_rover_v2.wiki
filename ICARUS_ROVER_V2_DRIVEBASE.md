@@ -14,6 +14,7 @@ The Drivebase consists of 2 DC Motors, gearing, 2 Quadrature Encoders and drive 
  * 3D Printed Tensioner Pulley x2
  * Double sided Timing Belt L Series x2
  * Andymark Quadrature Encoder (am-3132 360 Count x2 
+ * Vex Robotics Victor SPX Motor Controller (217-9191) x2
 
 
 # References
