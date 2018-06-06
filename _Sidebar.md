@@ -6,6 +6,6 @@
 * [Driver Station](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DRIVERSTATION)
 * Subsystems
   * [Drive Base](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DRIVEBASE)
-  * [Sensor Array-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SENSOR_ARRAY)
+  * [Sensor Array](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SENSOR_ARRAY)
   * [Frame](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_FRAME)
 
