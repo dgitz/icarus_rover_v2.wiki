@@ -1,6 +1,10 @@
 # Summary
 The Drivebase consists of 2 DC Motors, gearing, 2 Quadrature Encoders and drive wheels featuring tank treads.
-![](https://www.dropbox.com/s/z3lk83p1v2pal4q/DrivetrainAssy.jpg?raw=1)
+
+![](https://www.dropbox.com/s/io2dlh85s8meme9/DriveTrainAssy.bmp?raw=1)
+![](https://www.dropbox.com/s/gz66zni1kcdbsd1/DriveTrain_Top.bmp?raw=1)
+![](https://www.dropbox.com/s/68mwxpzyi804ti8/DriveTrain_Front.bmp?raw=1)
+![](https://www.dropbox.com/s/ctnajsknkjan16r/DriveTrain_Left.bmp?raw=1)
 
 # Components
  * Andymark Redline 775 (am-3775) x2 Motors
