@@ -8,5 +8,7 @@ The main fabrication tools that are required are:
  * Arbor Press
  * Laser Cutter (Or Bandsaw)
 
+![](https://www.dropbox.com/s/emfdiy6kgmdcag7/FrameBaseAssy.bmp?raw=1)
+
 
 #References
