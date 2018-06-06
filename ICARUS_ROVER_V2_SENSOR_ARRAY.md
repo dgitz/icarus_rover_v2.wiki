@@ -1,4 +1,6 @@
-# Sensor Array
+# Summary
+The Sensor Array consists of the following:
+ * Sonar distance sensors x4 (2 Front, 2 Rear)
 
 ## Image Recognition
 
