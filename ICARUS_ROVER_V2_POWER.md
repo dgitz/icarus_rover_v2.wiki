@@ -1,3 +1,5 @@
+# Summary
+The rover 
 # Comments
 * Use at least 2 LiPo batteries with a temporary supply (Super-Cap?) for switching between batteries.
 * While one is charging, Rover would operate on the other.
