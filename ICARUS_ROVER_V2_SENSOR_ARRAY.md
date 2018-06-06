@@ -1,7 +1,7 @@
 # Summary
 The Sensor Array consists of the following:
  * Sonar distance sensors x4 (2 Front, 2 Rear)
- * Raspberry Pi Camera
+ * Raspberry Pi Camera on a Pan/Tilt platform
  * Adafruit Microphone (3421) x2
  * Sparkfun 9DOF IMU (SEN-1400) x2
  * Asus Xtion Camera (Proposed)
