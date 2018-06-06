@@ -16,6 +16,9 @@ The Drivebase consists of 2 DC Motors, gearing, 2 Quadrature Encoders and drive 
  * Andymark Quadrature Encoder (am-3132 360 Count x2 
  * Vex Robotics Victor SPX Motor Controller (217-9191) x2
 
+# ToDo
+1. Confirm correct operation of the Rover Drivebase by successfully performing remote control operations
+1. Develop basic control loop software to accurately control the steering/velocity of the Rover using available sensors.
 
 # References
 
