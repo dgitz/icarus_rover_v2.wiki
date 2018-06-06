@@ -1,4 +1,7 @@
-#OPERATION
+# OPERATION
+[General Project Binder](https://www.dropbox.com/sh/f1g3z41ztlkg7po/AAAF4UO1x0oGDK817XDaHSUVa?dl=0)
+[Operating Instructions](https://www.dropbox.com/sh/261rkkcm84g1pfb/AADZxRoVaTQ5NQImntj7yziEa?dl=0)
+
 ## Arming/Disarming
 Every Module (Control, Compute) is connected to an Arm Pin. One Module is required to drive the Arm Signal.  All other Modules will read this Arm Signal.  
 
