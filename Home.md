@@ -1,4 +1,7 @@
-Welcome to the landing page for the ICARUS Rover v2.  This project is an extension of the [ICARUS Rover v1](https://github.com/dgitz/icarus_rover/wiki) and offers a multitude of enhancements and upgrades.
+Welcome to the landing page for the ICARUS Rover v2.  This project is an extension of the [ICARUS Rover v1]
+(https://github.com/dgitz/icarus_rover/wiki) and offers a multitude of enhancements and upgrades.
+
+[Grabcad 3D View of Model](https://grabcad.com/library/icarus-scout-1)
 ![](https://www.dropbox.com/s/b7iw72wi8lls9tz/ScoutAssy.jpg?raw=1)
 ![](https://www.dropbox.com/s/28flrdit3j3gbip/Top.bmp?raw=1)
 ![](https://www.dropbox.com/s/u73x1zvoek2b88w/Front.bmp?raw=1)
