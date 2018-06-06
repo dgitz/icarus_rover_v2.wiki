@@ -3,7 +3,6 @@ Welcome to the landing page for the ICARUS Rover v2.  This project is an extensi
 ![](https://www.dropbox.com/s/28flrdit3j3gbip/Top.bmp?raw=1)
 ![](https://www.dropbox.com/s/u73x1zvoek2b88w/Front.bmp?raw=1)
 ![](https://www.dropbox.com/s/99enesbh1bg6z4n/FrontLeft.bmp?raw=1)
-![](https://www.dropbox.com/s/eq6vhfmj4q2eutb/Iso.bmp?raw=1)
 ![](https://www.dropbox.com/s/rvw5ybbxqzeba37/Left.bmp?raw=1)
 ![](https://www.dropbox.com/s/lidoiw2sfw55gtw/Bottom.bmp?raw=1)
 
