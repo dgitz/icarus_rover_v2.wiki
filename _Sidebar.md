@@ -14,8 +14,7 @@
   * [Communications](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMM)
   * [Drive Base](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DRIVEBASE)
   * [Sensor Array](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SENSOR_ARRAY)
-  * [Rover Lift](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ROVERLIFT)
-  * [Robot Arm](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ARM)
+  * [Bucket](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_BUCKET)
   * [Power System](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_POWER)
   * [Pose](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_POSE)
 * Components
