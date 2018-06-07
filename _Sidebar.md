@@ -1,7 +1,5 @@
 * [Home](https://github.com/dgitz/icarus_rover_v2/wiki)
 * [ToDo](https://github.com/dgitz/icarus_rover_v2/wiki/TODO)
-* [Rover Concept](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_CONCEPT)
-* [Brainstorm](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_BRAINSTORM)
 * [Design Reference](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DESIGNREFERENCE)
 * [Driver Station](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DRIVERSTATION)
 * Subsystems
@@ -12,4 +10,6 @@
   * [Pose](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_POSE)
   * [Sensor Array](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SENSOR_ARRAY)
 * [Software](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SOFTWARE)
+* [Rover Concept](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_CONCEPT)
+* [Brainstorm](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_BRAINSTORM)
 
