@@ -1,4 +1,3 @@
-* [Instructions-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/INSTRUCTIONS)
 * [Operation-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/OPERATION)
 * [Software Dev-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/SOFTWARE_DEV)
 * [Architecture-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ARCHITECTaURE)
