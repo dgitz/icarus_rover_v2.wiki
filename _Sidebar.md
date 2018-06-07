@@ -11,5 +11,5 @@
   * [Power System](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_POWER)
   * [Pose](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_POSE)
   * [Sensor Array](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SENSOR_ARRAY)
-
+* [Software](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SOFTWARE)
 
