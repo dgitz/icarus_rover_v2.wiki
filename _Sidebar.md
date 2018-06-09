@@ -2,8 +2,8 @@
 * [Media](https://github.com/dgitz/icarus_rover_v2/wiki/MEDIA)
 * [ToDo](https://github.com/dgitz/icarus_rover_v2/wiki/TODO)
 * [Instructions](https://github.com/dgitz/icarus_rover_v2/wiki/INSTRUCTIONS)
-* [Design Reference](https://github.com/dgitz/icarus_rover_v2/wiki/DESIGNREFERENCE)
-* [Driver Station](https://github.com/dgitz/icarus_rover_v2/wiki/DRIVERSTATION)
+* [Design Reference](https://github.com/dgitz/icarus_rover_v2/wiki/DESIGN_REFERENCE)
+* [Driver Station](https://github.com/dgitz/icarus_rover_v2/wiki/DRIVER_STATION)
 * [Scenarios](https://github.com/dgitz/icarus_rover_v2/wiki/SCENARIOS) 
 * Subsystems
   * [Communications](https://github.com/dgitz/icarus_rover_v2/wiki/COMMUNICATION)  
