@@ -9,6 +9,9 @@ All ROS Nodes for the ICARUS System are built on a template node.  This allows a
 The following is a brief list of features that are common to all Nodes, with a few exceptions
  * Timing: Every Node (except the TimeMaster Node) reads a PPS ROS Topic and runs at a defined interval, and synchronized to this PPS input.  The TimeMaster Node generates the PPS ROS Topic.
  * Configuration: Every Node requests the /Device service (from the Master Node) to provide its Process whatever Device information it needs to initialize/run. The Master Node generates this information.
+ * Firmware: Every Node publishes Firmware Information at 10 Second intervals
+ * Heartbeat: Every Node publishes a Heartbeat at 10Hz
+ * Logging: Every Node/Process is able to write to a log file at different severity levels.  The minimum severity level to be output to this log file can be configured in the Node Launch file.
 
 # Overview
 ## Node
