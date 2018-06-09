@@ -15,7 +15,7 @@
   * [Control Modules](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_CONTROLMODULE)
   * [Sensors](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SENSORS)
 * [Software](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SOFTWARE)
-  * [ROS Nodes]((https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ROSNODES)
+  * [ROS Nodes](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ROSNODES)
   * Arduino Code
 * [Rover Concept](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_CONCEPT)
 * [Brainstorm](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_BRAINSTORM)
