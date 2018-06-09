@@ -9,7 +9,10 @@ Multiple sensors are provided on the ICARUS Scout:
 These are very capables IMU that provides high-rate measurement of 3 Acceleration Axis, 3 Rotational Rates, and 3 Magnetometer Axis measurements.  2 IMU's are installed on opposite sides of the Scout, and in opposite orientations to help remove any bias in the IMU measurements.
 
 ## Quadrature Encoder
-2 Quadrature Encoders are installed on the Scout, on each Drive side and are the 
+2 Quadrature Encoders are installed on the Scout, on each Drive side and are the [Andymark 34T Quadrature Encoder am-3132](https://www.andymark.com/E4T-OEM-Miniature-Optical-Encoder-Kit-p/am-3132.htm)
+![](https://www.dropbox.com/s/u2c0yn2bwa4bhs4/110003.jpg?raw=1)
+
+These devices are used to measure the rotational rate of a shaft.  For the Scout, one is attached to effectively each Drive motor.  This data can then be used to supplement the Pose computation for the scout.
 
 ## Microphone
 ## Potentiometer
