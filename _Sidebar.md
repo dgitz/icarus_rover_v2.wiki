@@ -4,6 +4,7 @@
 * [ToDo](https://github.com/dgitz/icarus_rover_v2/wiki/TODO)
 * [Instructions](https://github.com/dgitz/icarus_rover_v2/wiki/INSTRUCTIONS)
 * [Design Reference](https://github.com/dgitz/icarus_rover_v2/wiki/DESIGN_REFERENCE)
+* [Architecture](https://github.com/dgitz/icarus_rover_v2/wiki/ARCHITECTURE)
 * [Driver Station](https://github.com/dgitz/icarus_rover_v2/wiki/DRIVER_STATION)
 * [Diagnostic](https://github.com/dgitz/icarus_rover_v2/wiki/DIAGNOSTIC)
 * [Simulation](https://github.com/dgitz/icarus_rover_v2/wiki/SIMULATION)
