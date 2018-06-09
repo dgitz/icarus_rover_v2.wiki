@@ -15,6 +15,7 @@ The Command System is responsible for telling the Rover what to do.  This includ
 # ToDo
  * Power-On Calibration (POC)
  * Power-On Self-Test (POST)
+ * Profiler
 # Power-On Calibration (POC)
 
 1. Drive-forwards: Calibrate Encoder w/ IMU X-Acceleration
