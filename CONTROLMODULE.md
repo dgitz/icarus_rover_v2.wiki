@@ -12,10 +12,10 @@ The purpose of the ControlModule is to communicate and direct lowr level functio
  * Interface with any Sensors that support the following: I2C, SPI, Serial
  * Control Actuators
 
+A ControlModule will likely be equipped with various Raspberry Pi Hats, to allow this functionality.
+
 The purpose of the ControlModule is NOT to do the following:
  * Perform resource intensive computation, such as image processing, LIDAR processing, AI learning, etc.
-
-A ControlModule will likely be equipped with various Raspberry Pi Hats, to allow this functionality.
 
 # Boot 
 Control Modules run ~/scripts/rover_boot after the network interfaces come up.
