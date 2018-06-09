@@ -13,6 +13,3 @@
     * [Sensor Computer-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SC)
   * Actuators-UPDATE
 
-* [Diagnostic-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DIAGNOSTIC)
-* [Simulation-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SIM)
-* [Troubleshooting-UPDATE](https://github.com/dgitz/icarus_rover/wiki/ICARUS_ROVER_V2_TSHOOT)
