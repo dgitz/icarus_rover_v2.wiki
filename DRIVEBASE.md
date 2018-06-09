@@ -1,5 +1,5 @@
 # Summary
-The Drivebase consists of 2 DC Motors, gearing, 2 Quadrature Encoders and drive wheels featuring tank treads.
+The Drivebase consists of 2 DC Motors, sprockets, roller chain, chain and belt tensioners, 2 Quadrature Encoders and drive wheels featuring tank treads.
 
 ![](https://www.dropbox.com/s/io2dlh85s8meme9/DriveTrainAssy.bmp?raw=1)
 ![](https://www.dropbox.com/s/gz66zni1kcdbsd1/DriveTrain_Top.bmp?raw=1)
