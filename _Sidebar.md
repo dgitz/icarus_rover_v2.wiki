@@ -16,7 +16,7 @@
   * [Sensors](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SENSORS)
 * [Software](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SOFTWARE)
   * ROS Nodes
-  * Board
+    * Board
       * [GPIO Node -UPDATE (Obsolete)](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_GPIONODE)
       * [Board Controller Node-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_TASK_BOARDCONTROLLERNODE)
     * Control
