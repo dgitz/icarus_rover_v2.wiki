@@ -5,6 +5,10 @@ All ROS Nodes for the ICARUS System are built on a template node.  This allows a
   * Unit Test [.cpp]
   * Sample Launch File [.launch]
   * README [.md]
+# Common Features to all Nodes
+The following is a brief list of features that are common to all Nodes, with a few exceptions
+ * Timing: Every Node (except the TimeMaster Node) reads a PPS ROS Topic and runs at a defined interval, and synchronized to this PPS input.  The TimeMaster Node generates the PPS ROS Topic.
+ * Configuration: Every Node requests the /Device service (from the Master Node) to provide its Process whatever Device information it needs to initialize/run. The Master Node generates this information.
 
 # Overview
 ## Node
