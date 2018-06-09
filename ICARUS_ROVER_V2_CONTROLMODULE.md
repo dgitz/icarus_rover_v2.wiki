@@ -1,32 +1,19 @@
-# ControlModule
+# Summary
 
 The ICARUS System is controlled by multiple _ControlModules_.
 The ControlModule is based on a [Raspberry Pi 2 Model B](http://www.makershed.com/products/raspberry-pi-2).  The ControlModule communicates over Ethernet to other ControlModules and ComputeModules.  
 
-The purpose of the ControlModule is to communicate and direct the ArduinoBoards that are connected to it, which are the primary source of all Input/Output for the Robot.  More information about the ArduinoBoards used can be found here: [link](https://github.com/dgitz/arduino_board/wiki)  Additionally standard Raspberry Pi Hats/Capes may be connected to the ControlModule as well.
+The purpose of the ControlModule is to communicate and direct lowr level functions on the ICARUS System.  This includes, but is not limited to, the following:
+ * Run ROS Nodes
+ * Data Acquisition for Pi Camera
+ * Direct ArduinoBoards
+ * Interface with any Sensors that support the following: I2C, SPI, Serial
+ * Control Actuators
 
+The purpose of the ControlModule is NOT to do the following:
+ * Perform resource intensive computation, such as image processing, LIDAR processing, AI learning, etc.
 
-
-## Requirements
-
-* 4 USB Ports
-* Ethernet Port
-
-As the ControlModules are the primary connection to all I/O on the Robot, here are the current I/O requirements.  These Requirements are still under development and are subject to change.
-
-| I/O                 | Drive Base | Power Controller | Lift Controller     | Arm Controller     |
-|---------------------|:----------:|:----------------:|:-------------------:|:------------------:|
-|Force Sensor Input   | 0          |        0         |      4              |        2           | 
-|Analog Input         | 0          |        0         |      0              |        0           | 
-|Analog Output        | 0          |        0         |      0              |        0           | 
-|Digital Input        | 0          |        0         |      8              |        0           | 
-|Quadrature Input     | 4          |        0         |      8              |        0           |
-|Digital Output       | 4          |        0         |      8              |        0           | 
-|GPIO                 | 0          |        0         |      0              |        0           | 
-|PWM Output           | 12         |        0         |      8              |        6           | 
-|UART Ports           |    ?       |        ?         |      ?              |        ?           |
-|I2C Ports            |    ?       |        ?         |      ?              |        ?           |
-|SPI Ports            |    ?       |        ?         |      ?              |        ?           |
+A ControlModule will likely be equipped with various Raspberry Pi Hats, to allow this functionality.
 
 # Boot 
 Control Modules run ~/scripts/rover_boot after the network interfaces come up.
@@ -40,6 +27,9 @@ Control Modules run ~/scripts/rover_boot after the network interfaces come up.
   4. If Ping is successful turn Power LED (RED) On
   5. If Ping is not successful exit.
 
+# ToDo
+ * Figure out Cross-Compilation for desktop Environment
+ 
 # References
 http://www.thegeekstuff.com/2008/11/3-steps-to-perform-ssh-login-without-password-using-ssh-keygen-ssh-copy-id
 
