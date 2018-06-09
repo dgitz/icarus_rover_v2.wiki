@@ -1,6 +1,6 @@
-* [Operation-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/OPERATION)
+
 * [Software Dev-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/SOFTWARE_DEV)
-* [Architecture-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_ARCHITECTaURE)
+
 * [Theory-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_THEORY)
 * Scenarios-UPDATE
   * [Image Classifier-UPDATE](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SCENARIO_IMAGECLASSIFIER)
