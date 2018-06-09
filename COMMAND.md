@@ -1,4 +1,4 @@
-# Command
+# Summary
 
 The Command System is responsible for telling the Rover what to do.  This includes:
 * Launching the tasks on the Rover
@@ -12,6 +12,9 @@ The Command System is responsible for telling the Rover what to do.  This includ
 * Logging all relavant information
 * Initializing its Webserver for Remote Access
 
+# ToDo
+ * Power-On Calibration (POC)
+ * Power-On Self-Test (POST)
 # Power-On Calibration (POC)
 
 1. Drive-forwards: Calibrate Encoder w/ IMU X-Acceleration
