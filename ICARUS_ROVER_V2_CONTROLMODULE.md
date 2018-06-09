@@ -3,6 +3,8 @@
 The ICARUS System is controlled by multiple _ControlModules_.
 The ControlModule is based on a [Raspberry Pi 2 Model B](http://www.makershed.com/products/raspberry-pi-2).  The ControlModule communicates over Ethernet to other ControlModules and ComputeModules.  
 
+![](https://www.dropbox.com/s/ofhj908ab59l7vs/100003.jpg?raw=1)
+
 The purpose of the ControlModule is to communicate and direct lowr level functions on the ICARUS System.  This includes, but is not limited to, the following:
  * Run ROS Nodes
  * Data Acquisition for Pi Camera
