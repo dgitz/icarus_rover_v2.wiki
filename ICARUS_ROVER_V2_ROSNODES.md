@@ -25,6 +25,10 @@ The Node process is much more specific to the task at hand, but is still general
  * Processing the inputs and generating diagnostic information
  * Setting outputs for the Node to publish
  * Running Self Diagnostics
+
+Some important things to note for the Process:
+ * Have no knowledge of the real world time.  This allows the Unit Test to dictate an artificial time source.  i.e., the Process is updated every time step and given the time since it was last updated in seconds (it does not compute this itself).  As such, the Unit Test can call a process with an arbitrary time step (such as .01 seconds or 300000 seconds) without having to actually wait that long.
+ * The Process self-initializes based on the Device information that it is provided.  The Node requests all Device information for the Device it is running on, and passes all this to the Process.  The Process then picks what Device information it needs to run a given Task and initializes.  For example, if the Process is to control a Raspberry Pi Hat, the Device information will also contain all GPIO pins and pin types, and the Process will then initialize its logic accordingly.
 ## Unit Test
 For every Node, a Unit Test is built.  The purpose of the Unit Test is to exercise the logic of the Process as much as possible, including corner cases and such, to lessen the time required for debugging when running the system.  The Unit Test framework used throughout is gtest.
 ## Sample Launch File
