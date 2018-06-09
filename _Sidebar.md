@@ -1,4 +1,5 @@
 * [Home](https://github.com/dgitz/icarus_rover_v2/wiki)
+* [Media](https://github.com/dgitz/icarus_rover_v2/wiki/MEDIA)
 * [ToDo](https://github.com/dgitz/icarus_rover_v2/wiki/TODO)
 * [Instructions](https://github.com/dgitz/icarus_rover_v2/wiki/INSTRUCTIONS)
 * [Design Reference](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DESIGNREFERENCE)
