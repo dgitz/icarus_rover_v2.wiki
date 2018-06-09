@@ -15,6 +15,10 @@ These are very capables IMU that provides high-rate measurement of 3 Acceleratio
 These devices are used to measure the rotational rate of a shaft.  For the Scout, one is attached to effectively each Drive motor.  This data can then be used to supplement the Pose computation for the scout.
 
 ## Microphone
+2 Microphones are installed on the Scout, on each side, and are the [Adafruit I2S MEMS 3421](https://www.adafruit.com/product/3421)
+![](https://www.dropbox.com/s/iwv2ssz9dja8nwm/160002.jpg?raw=1)
+
+These devices are used for speech recognition.
 ## Potentiometer
 ## Pi Camera
  
