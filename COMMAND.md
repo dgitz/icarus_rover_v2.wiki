@@ -102,7 +102,7 @@ There are 4 Levels of Diagnostic Scans:
   * Purpose: 
 
 1. Level 4
-  * Cycle Time: 1000 Seconds or at the request of the Central Diagnostics Task
+  * Cycle Time: N/A.  Runs only at the request of the Central Diagnostics Task
   * Purpose: Runs complete state machine testing.  
 
 Each Task running on the Rover will publish Diagnostic Messages.  Additionally a Controller Diagnostics Task will run on each Controller Board that monitors CPU usage, RAM usage and network throughput.  A Central Diagnostics Task will run on the Robot Controller that monitors all Diagnostic messages.
