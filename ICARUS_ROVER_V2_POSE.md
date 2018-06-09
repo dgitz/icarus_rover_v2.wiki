@@ -5,6 +5,8 @@ The Rover Pose Subsystem currently consists of the following sensors:
 
 A multiple-stage Kalman filter will be developed to compute the Rover Pose.  2 IMU's are used to counter the effect of IMU Gyro bias when integrating the output of the IMU Rotation Rate sensor values.
 
+[Pose Documentation](https://www.dropbox.com/s/bfxc9m92i24nuum/Pose.docx?dl=0)
+
 # ToDo
 1. Write software to read IMU data 
 1. Write software to read Encoder data
