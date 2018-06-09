@@ -3,6 +3,7 @@
 * [Instructions](https://github.com/dgitz/icarus_rover_v2/wiki/INSTRUCTIONS)
 * [Design Reference](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DESIGNREFERENCE)
 * [Driver Station](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DRIVERSTATION)
+* [Scenarios](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_SCENARIOS) 
 * Subsystems
   * [Communications](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_COMM)  
   * [Drive Base](https://github.com/dgitz/icarus_rover_v2/wiki/ICARUS_ROVER_V2_DRIVEBASE)
