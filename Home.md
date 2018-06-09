@@ -16,3 +16,6 @@ Welcome to the landing page for the ICARUS Rover v2.  This project is an extensi
 1. Describe Kinematics of Bucket based on angle sensors
 1. Test Drive power electronics on Test-Stand
 1. Develop software to support Remote Control operation of Drive Train
+
+# References
+[Complete Bill Of Materials](https://www.dropbox.com/s/lxz99q2ty42mlg4/BOM.csv?dl=0)
