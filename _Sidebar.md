@@ -12,6 +12,8 @@
 * [Troubleshooting](https://github.com/dgitz/icarus_rover_v2/wiki/TROUBLESHOOT)
 * [Scenarios](https://github.com/dgitz/icarus_rover_v2/wiki/SCENARIOS) 
 * Subsystems
+  * [Bucket](https://github.com/dgitz/icarus_rover_v2/wiki/BUCKET)
+  * [Command](https://github.com/dgitz/icarus_rover_v2/wiki/COMMAND)
   * [Communications](https://github.com/dgitz/icarus_rover_v2/wiki/COMMUNICATION)  
   * [Drive Base](https://github.com/dgitz/icarus_rover_v2/wiki/DRIVEBASE)
   * [Frame](https://github.com/dgitz/icarus_rover_v2/wiki/FRAME)
