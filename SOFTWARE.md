@@ -11,23 +11,23 @@ The different embedded devices that are part of the Rover use different pieces o
 # Development
 This page provides instructions for using various aspects of the software environment.
 
-# Timing
-## Sync
+## Timing
+### Sync
 If the parameter "require_pps_to_start" is set to "true", the node will not run user code until it receives at least 1 pps input.
-## PPS
+### PPS
 Pulse Per Second.  The topic "/pps" is a 1 Hz signal that any node can listen to.  
 
-## Timed Loops
+### Timed Loops
  * Very Fast Loop: 1000 Hz
  * Fast Loop: 100 Hz
  * Medium Loop: 10 Hz
  * Slow Loop: 1 Hz
  * Very Slow Loop: 0.1 Hz
 
-# Resources Used
+## Resources Used
 Each node will report its PID, CPU Usage (in %) and RAM Usage (in MegaBytes).
 
-# Logging
+## Logging
 
 Instructions
 
