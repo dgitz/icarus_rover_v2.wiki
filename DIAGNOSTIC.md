@@ -1,8 +1,8 @@
 # Device Resources
-Each Node will publish information containing the amount of RAM (MB) and CPU Used by the node to the topic nodename/resource
+ * Every Device that is capbale of running ROS Nodes will publish information containing the amount of RAM (MB) and CPU Used by the node to the topic nodename/resource
 
-# ICARUS Rover Diagnostics
-The ICARUS Rover Diagnostics are ROS Messages defined by 6 Fields and an optional Message.
+# Diagnostic Definition
+The ICARUS Rover Diagnostics are Messages defined by 6 Fields and an optional Message.
 
 ## Field 1: System
 
