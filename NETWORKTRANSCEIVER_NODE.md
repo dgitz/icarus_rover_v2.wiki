@@ -1,4 +1,9 @@
 # NETWORK TRANSCEIVER NODE
+## Purpose
+Converts various ROS Topics to UDP Messages:
+* icarus_rover_v2::diagnostic --> UDP (DIAGNOSTIC_ID: 0xAB12)
+* icarus_rover_v2::device --> UDP (DEVICE_ID: 0xAB13)
+
 ## Package Info
 * No extra packages required.
 
@@ -16,10 +21,7 @@ Master
 ## Development Branch
 gui_comm
 
-## Purpose
-Converts various ROS Topics to UDP Messages:
-* icarus_rover_v2::diagnostic --> UDP (DIAGNOSTIC_ID: 0xAB12)
-* icarus_rover_v2::device --> UDP (DEVICE_ID: 0xAB13)
+
 
 ## Development History
 1-Aug-2016
