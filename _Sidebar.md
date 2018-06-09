@@ -2,7 +2,7 @@
 * [Supporting Projects](https://github.com/dgitz/icarus_rover_v2/wiki/SUPPORTING_PROJECTS)
 * [Media](https://github.com/dgitz/icarus_rover_v2/wiki/MEDIA)
 * [Operation](https://github.com/dgitz/icarus_rover_v2/wiki/OPERATION)
-* [Instructions](https://github.com/dgitz/icarus_rover_v2/wiki/INSTRUCTIONS)
+* [Special Instructions](https://github.com/dgitz/icarus_rover_v2/wiki/SPECIAL_INSTRUCTIONS)
 * [Design Reference](https://github.com/dgitz/icarus_rover_v2/wiki/DESIGN_REFERENCE)
 * [Architecture](https://github.com/dgitz/icarus_rover_v2/wiki/ARCHITECTURE)
 * [Driver Station](https://github.com/dgitz/icarus_rover_v2/wiki/DRIVER_STATION)
