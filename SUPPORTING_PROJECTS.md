@@ -1,10 +1,11 @@
 # Summary
 There are various projects that support the Scout, many developed by myself.  Here is a listing:
  * Component Database
- * icarus_rover_v2: branch: master
- * eROS: branch: development
- * DriverStation: branch: master
- * icarus_board: branch: master
+ * [icarus_rover_v2](https://github.com/dgitz/icarus_rover_v2): branch: master
+ * [eROS](https://github.com/dgitz/eROS): branch: development
+ * [icarus_gui](https://github.com/dgitz/icarus_gui): 
+ * [DriverStation](https://github.com/dgitz/DriverStation): branch: master
+ * [icarus_board](https://github.com/dgitz/icarus_board): branch: master
  * CameraPanTilt
  * PoseTrack
 
