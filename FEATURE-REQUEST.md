@@ -6,6 +6,10 @@ As GitHub Issues list does not support issue prioritization, the following proce
 3. Any User Stories not actively worked will be listed in this document, and prioritized here.
 
 # Feature Request
+-- PRIORITIZED BACK LOG --
+1. Support Safety Task
+1. Update launch files from DeviceFile
+
 -- BACK LOG --
 * Support TestBench Mode
 * Update Pose Node to combine multiple IMU Streams
@@ -19,10 +23,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Develop Pose
 * Develop Power Monitoring/Reporting Functionality
 * Develop Auto-Recharge functionality
-* Support Safety Task
 * Put image processing stuff into vision helper class
 * Have stopSystem and launchSystem in GUI
-* Update launch files from DeviceFile
 * Create device tree diagram automatically
 * Add process logging to get ram and cpu usage for each process on a device
 * Create rosbag helper script
