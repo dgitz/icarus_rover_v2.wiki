@@ -11,6 +11,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 1. Update launch files from DeviceFile
 
 -- BACK LOG --
+* Run ROSCore on ControlModule
+* Move Host Computer ROS Tasks to ControlModule
 * Support TestBench Mode
 * Update Pose Node to combine multiple IMU Streams
 * Update IMU code to rotate acc data by mounting angle offsets
