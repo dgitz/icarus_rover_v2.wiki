@@ -14,3 +14,28 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Support bluetooth input device
 * Find center of target in image
 * Support Control Groups
+* Target Locator
+* Implement pps and NTP server architecture
+* Develop Pose
+* Develop Power Monitoring/Reporting Functionality
+* Develop Auto-Recharge functionality
+* Support Safety Task
+* Put image processing stuff into vision helper class
+* Have stopSystem and launchSystem in GUI
+* Update launch files from DeviceFile
+* Create device tree diagram automatically
+* Add process logging to get ram and cpu usage for each process on a device
+* Create rosbag helper script
+* Sync in Parallel
+* Support many capabilities of a Device
+* Be able to input a formatted c string to log
+* Support Text To Speech
+* Report Active Scenario in UI
+* Ping Devices from UI
+* Add charts for RAM/CPU Usage
+
+
+
+
+
+
