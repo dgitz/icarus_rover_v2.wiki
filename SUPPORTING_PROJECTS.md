@@ -3,7 +3,7 @@ There are various projects that support the Scout, many developed by myself.  He
  * Component Database
  * [icarus_rover_v2](https://github.com/dgitz/icarus_rover_v2): branch: master
  * [eROS](https://github.com/dgitz/eROS): branch: development
- * [icarus_gui](https://github.com/dgitz/icarus_gui): 
+ * [icarus_gui](https://github.com/dgitz/icarus_gui): branch: master
  * [DriverStation](https://github.com/dgitz/DriverStation): branch: master
  * [icarus_board](https://github.com/dgitz/icarus_board): branch: master
  * CameraPanTilt
