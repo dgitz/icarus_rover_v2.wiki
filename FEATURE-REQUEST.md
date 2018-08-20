@@ -11,6 +11,9 @@ As GitHub Issues list does not support issue prioritization, the following proce
 1. Update launch files from DeviceFile
 
 -- BACK LOG --
+* Diagnostic Improvements
+  * Wait for LCD,Speaker
+  * Define: LED's, LCD's,Speakers,buzzer,etc.
 * Run ROSCore on ControlModule
 * Move Host Computer ROS Tasks to ControlModule
 * Support TestBench Mode
