@@ -31,8 +31,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Develop Auto-Recharge functionality
 * Put image processing stuff into vision helper class
 * Have stopSystem and launchSystem in GUI
-* Create device tree diagram automatically
-  * See: https://en.wikipedia.org/wiki/DOT_(graph_description_language)
 * Add process logging to get ram and cpu usage for each process on a device
 * Create rosbag helper script
 * Sync in Parallel
