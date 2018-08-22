@@ -7,7 +7,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 -- PRIORITIZED BACK LOG --
-1. Support Safety Task
+1. Run ROSCore on ControlModule
+1. Move Host Computer ROS Tasks to ControlModule
 1. Update launch files from DeviceFile
 
 -- BACK LOG --
@@ -15,8 +16,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Diagnostic Improvements
   * Wait for LCD,Speaker
   * Define: LED's, LCD's,Speakers,buzzer,etc.
-* Run ROSCore on ControlModule
-* Move Host Computer ROS Tasks to ControlModule
 * Support TestBench Mode
 * Update Pose Node to combine multiple IMU Streams
 * Update IMU code to rotate acc data by mounting angle offsets
