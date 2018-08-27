@@ -12,6 +12,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 1. Update launch files from DeviceFile
 
 -- BACK LOG --
+* Unit Test Nodes
 * Support Task Types: Hardware,Computation,etc.
 * Diagnostic Improvements
   * Wait for LCD,Speaker
