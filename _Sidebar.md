@@ -1,4 +1,5 @@
 * [Home](https://github.com/dgitz/icarus_rover_v2/wiki)
+* [Applications](https://github.com/dgitz/icarus_rover_v2/wiki/APPLICATIONS)
 * [Feature Requests](https://github.com/dgitz/icarus_rover_v2/wiki/FEATURE-REQUEST)
 * [Supporting Projects](https://github.com/dgitz/icarus_rover_v2/wiki/SUPPORTING_PROJECTS)
 * [Media](https://github.com/dgitz/icarus_rover_v2/wiki/MEDIA)
