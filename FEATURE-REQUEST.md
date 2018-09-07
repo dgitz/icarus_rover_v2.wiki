@@ -8,7 +8,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 # Feature Request
 -- PRIORITIZED BACK LOG --
 1. Run ROSCore on ControlModule
-1. Move Host Computer ROS Tasks to ControlModule
 1. Update launch files from DeviceFile
 
 -- BACK LOG --
