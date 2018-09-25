@@ -7,12 +7,12 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 -- PRIORITIZED BACK LOG --
-1. Device driver: Speakers
-1. Update launch files from DeviceFile
+
 
 -- BACK LOG --
-* Device driver: Microphone
+* Fast Boot
 * Device driver: IMUs
+* Update launch files from DeviceFile
 * Unit Test Nodes
 * Support Task Types: Hardware,Computation,etc.
 * Diagnostic Improvements
