@@ -7,11 +7,11 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 -- PRIORITIZED BACK LOG --
-
-
+1. Device driver: IMUs
+1. Update IMU code to rotate acc data by mounting angle offsets
+1. Create rosbag helper script
 -- BACK LOG --
 * Fast Boot
-* Device driver: IMUs
 * Update launch files from DeviceFile
 * Unit Test Nodes
 * Support Task Types: Hardware,Computation,etc.
@@ -20,7 +20,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
   * Define: LED's, LCD's,Speakers,buzzer,etc.
 * Support TestBench Mode
 * Update Pose Node to combine multiple IMU Streams
-* Update IMU code to rotate acc data by mounting angle offsets
 * Update IMU code to use optional filtering.
 * Support bluetooth input device
 * Find center of target in image
@@ -33,7 +32,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Put image processing stuff into vision helper class
 * Have stopSystem and launchSystem in GUI
 * Add process logging to get ram and cpu usage for each process on a device
-* Create rosbag helper script
 * Sync in Parallel
 * Support many capabilities of a Device
 * Be able to input a formatted c string to log
