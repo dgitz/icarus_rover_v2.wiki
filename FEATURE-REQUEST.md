@@ -13,6 +13,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 1. Bucket Node
 
 -- BACK LOG --
+* Scout Simulator
 * Fast Boot
 * Update launch files from DeviceFile
 * Unit Test Nodes
