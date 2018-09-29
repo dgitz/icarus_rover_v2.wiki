@@ -13,6 +13,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 1. Update IMU code to rotate acc data by mounting angle offsets
 1. Create rosbag helper script
 1. Bucket Node
+1. Wi-Fi on TestBench
 
 -- BACK LOG --
 * Scout Simulator
