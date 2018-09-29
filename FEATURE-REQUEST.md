@@ -7,6 +7,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 -- PRIORITIZED BACK LOG --
+1. Analog sensor driver
+1. Bucket motor actuator driver
 1. Device driver: IMUs
 1. Update IMU code to rotate acc data by mounting angle offsets
 1. Create rosbag helper script
