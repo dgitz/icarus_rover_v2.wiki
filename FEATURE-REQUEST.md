@@ -14,6 +14,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 -- BACK LOG --
 * Scout Simulator
+* PID Tuning in GUI
+* 2-way Sync config files based on timestamp modified
 * Fast Boot
 * Update launch files from DeviceFile
 * Unit Test Nodes
