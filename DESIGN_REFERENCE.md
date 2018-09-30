@@ -24,9 +24,16 @@ All Compute Modules and Controller Modules should be time synchronized in ROS vi
 Reference: http://www.ros.org/reps/rep-0103.html
 
 x: Forwards
+
 y: Left
+
 z: Up
-<a href="https://www.codecogs.com/eqnedit.php?latex=\varphi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\varphi" title="\varphi" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\varphi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\varphi" title="\varphi" /></a>: Roll
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\phi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\phi" title="\phi" /></a>: Pitch
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\theta" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\theta" title="\theta" /></a>: Yaw
 
 ## Orientation
 ### Heading
