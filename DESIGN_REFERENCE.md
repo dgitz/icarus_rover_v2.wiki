@@ -21,6 +21,8 @@ This document details all design best-practices and standards for the ICARUS Rov
 All Compute Modules and Controller Modules should be time synchronized in ROS via chrony and a GPS Receiver.
 
 # Pose
+Reference: http://www.ros.org/reps/rep-0103.html
+
 ## Orientation
 ### Heading
 The orientation of the Rover relative to True North. Whenever the term "Heading" is used, this equates to the standard Compass Heading Definition:
