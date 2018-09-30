@@ -23,6 +23,11 @@ All Compute Modules and Controller Modules should be time synchronized in ROS vi
 # Pose
 Reference: http://www.ros.org/reps/rep-0103.html
 
+x: Forwards
+y: Left
+z: Up
+<a href="https://www.codecogs.com/eqnedit.php?latex=\varphi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\varphi" title="\varphi" /></a>
+
 ## Orientation
 ### Heading
 The orientation of the Rover relative to True North. Whenever the term "Heading" is used, this equates to the standard Compass Heading Definition:
