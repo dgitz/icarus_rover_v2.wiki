@@ -23,7 +23,7 @@ All Compute Modules and Controller Modules should be time synchronized in ROS vi
 # Pose
 Reference: http://www.ros.org/reps/rep-0103.html
 
-X: Wasting
+X: Easting
 
 Y: Northing
 
