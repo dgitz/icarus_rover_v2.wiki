@@ -3,6 +3,10 @@
 
 # Operation
 
+# Configuration
+
+## Update Model
+
 # Simulated Sensors
 ## Imus
 
@@ -16,3 +20,4 @@
 
 
 # References
+http://gazebosim.org/tutorials?tut=guided_i2
