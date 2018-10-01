@@ -6,6 +6,9 @@
 # Configuration
 
 ## Update Model
+1. Open Model in Autodesk Inventor
+1. Shrinkwrap Model to create an stp file as small as possible
+1. Follow instructions [here.]( http://gazebosim.org/tutorials?tut=guided_i2)
 
 # Simulated Sensors
 ## Imus
