@@ -7,8 +7,12 @@
 
 ## Update Model
 1. Open Model in Autodesk Inventor
-1. Shrinkwrap Model to create an stp file as small as possible
-1. Follow instructions [here.]( http://gazebosim.org/tutorials?tut=guided_i2)
+1. Export Model as .stl
+1. Open in MeshLab
+1. For Base Assembly:
+  1. Rotate Z-Axis by 270 degrees
+1. Export object as .dae
+1. Overwrite object in models/scout/ with this new .dae
 
 # Simulated Sensors
 ## Imus
