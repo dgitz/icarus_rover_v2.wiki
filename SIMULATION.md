@@ -30,4 +30,7 @@ In Gazebo a Model of the Scout is loaded based on real-world dynamics and kinema
 
 # References
 http://gazebosim.org/tutorials?tut=guided_i2
+
 http://gazebosim.org/tutorials
+
+http://sdformat.org/spec?ver=1.6&elem=sdf
