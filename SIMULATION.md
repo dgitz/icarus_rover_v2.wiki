@@ -1,6 +1,8 @@
 # Summary
 [ROS Gazebo](http://wiki.ros.org/gazebo_ros_pkgs) will be used for all Simulation.
 
+In Gazebo a Model of the Scout is loaded based on real-world dynamics and kinematics.  The Scout Model is controlled from either the DriverStation Joystick or a Script and outputs various sensor data based on the Real Scout.
+
 # Operation
 
 # Configuration
