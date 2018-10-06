@@ -3,6 +3,19 @@
 
 In Gazebo a Model of the Scout is loaded based on real-world dynamics and kinematics.  The Scout Model is controlled from either the DriverStation Joystick or a Script and outputs various sensor data based on the Real Scout.
 
+# Overview
+A simulated Scout Robot will be deployed in Gazebo.  The Simulated Scout will include the following:
+ * Equivelant kinematics and constraints as the real Scout.
+ * Inertial properties for actuators and body
+ * Act as an equivelant Scout: Reads PWM Output Signals (ROS-->UDP) and other Actuator Outputs
+ * Sets Target Simulated Actuator Outputs based on these commands
+ * Transmits Simulated Sensor Data of Simulated Scout, such as Encoder, IMU, and others based on modeled Real Sensor profiles.
+ * Also transmit current pose of Simulated Scout for debugging
+
+This allows the following:
+ * Development of Pose Tasks based on Simulated Sensor Data
+ * Development of Control Algorithms (PID Tuning)   
+
 # Operation
 
 # Configuration
