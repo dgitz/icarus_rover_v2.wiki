@@ -15,6 +15,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 1. Wi-Fi on TestBench
 
 -- BACK LOG --
+* IMU Reset and Diagnostics
 * Scout Simulator
 * PID Tuning in GUI
 * 2-way Sync config files based on timestamp modified
