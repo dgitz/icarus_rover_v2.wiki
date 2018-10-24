@@ -9,12 +9,12 @@ As GitHub Issues list does not support issue prioritization, the following proce
 -- PRIORITIZED BACK LOG --
 1. Analog sensor driver
 1. Bucket motor actuator driver
-1. Update IMU code to rotate acc data by mounting angle offsets
 1. Create rosbag helper script
 1. Bucket Node
 1. Wi-Fi on TestBench
 
 -- BACK LOG --
+* Update IMU code to rotate acc data by mounting angle offsets
 * IMU Reset and Diagnostics
 * Scout Simulator
 * PID Tuning in GUI
