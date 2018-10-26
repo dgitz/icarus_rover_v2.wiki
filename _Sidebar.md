@@ -25,7 +25,7 @@
   * [Control Modules](https://github.com/dgitz/icarus_rover_v2/wiki/CONTROLMODULE)
   * [Sensors](https://github.com/dgitz/icarus_rover_v2/wiki/SENSORS)
 * [Software](https://github.com/dgitz/icarus_rover_v2/wiki/SOFTWARE)
-  * [ROS Nodes](https://github.com/dgitz/icarus_rover_v2/wiki/ROSNODES)
+  * [ROS Nodes](https://github.com/dgitz/icarus_rover_v2/wiki/ROS-NODES)
     * Communication
       * [Network Transceiver](https://github.com/dgitz/icarus_rover_v2/wiki/NETWORKTRANSCEIVER_NODE)
   * Arduino Code
