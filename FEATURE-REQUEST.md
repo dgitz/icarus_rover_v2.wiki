@@ -15,6 +15,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 -- BACK LOG --
 * Update IMU code to rotate acc data by mounting angle offsets
+* Diagnostics UI in Web Page
 * Pin Input/Output should be individually published
 * IMU Reset and Diagnostics
 * Scout Simulator
