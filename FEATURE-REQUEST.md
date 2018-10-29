@@ -7,10 +7,11 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 ## PRIORITIZED BACK LOG 
-1. Analog sensor driver
-1. Bucket motor actuator driver
 1. Create rosbag helper script
 1. Bucket Node
+  1. Analog sensor driver
+  1. Bucket motor actuator driver
+  1. Bucket Kinematics
 1. Wi-Fi on TestBench
 
 ## BACK LOG 
