@@ -15,7 +15,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 -- BACK LOG --
 * Update IMU code to rotate acc data by mounting angle offsets
-* Remote EStop: [Sparkfun SAMD21 PRO RF](https://learn.sparkfun.com/tutorials/sparkfun-samd21-pro-rf-hookup-guide?_ga=2.42428770.652670281.1540806863-2080210690.1540806863&_gac=1.14353093.1540806863.CjwKCAjwvNXeBRAjEiwAjqYhFos3rHAWod5acpqdTc9DgcGEAWagfPK6QFF5ySHjwMOFbobQrCPIYBoCa-sQAvD_BwE)
+* Remote EStop: [Sparkfun SAMD21 PRO RF](https://learn.sparkfun.com/tutorials/sparkfun-samd21-pro-rf-hookup-guide?_ga=2.42428770.652670281.1540806863-2080210690.1540806863&_gac=1.14353093.1540806863.CjwKCAjwvNXeBRAjEiwAjqYhFos3rHAWod5acpqdTc9DgcGEAWagfPK6QFF5ySHjwMOFbobQrCPIYBoCa-sQAvD_BwE) or _maybe_ [XBee Pro Series 1](https://www.sparkfun.com/products/8710)
 * Diagnostics UI in Web Page
 * Pin Input/Output should be individually published
 * IMU Reset and Diagnostics
