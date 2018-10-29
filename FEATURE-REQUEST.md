@@ -47,6 +47,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Report Active Scenario in UI
 * Ping Devices from UI
 * Add charts for RAM/CPU Usage
+* Make CMakeLists file dependent only on architecture, not device (i.e. store in eROS repo)
 
 ### Simulation
 * Scout Simulator
