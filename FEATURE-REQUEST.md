@@ -48,6 +48,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Ping Devices from UI
 * Add charts for RAM/CPU Usage
 * Make CMakeLists file dependent only on architecture, not device (i.e. store in eROS repo)
+* Resolve build warnings: arm-linux-gnueabihf/libconsole_bridge.so, may conflict with libboost_thread.so.1.55.0
+
 
 ### Simulation
 * Scout Simulator
