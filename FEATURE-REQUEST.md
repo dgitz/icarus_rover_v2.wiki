@@ -15,7 +15,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 1. Wi-Fi on TestBench
 
 ## BACK LOG 
-###Configuration
+### Configuration
 * Create webserver for config management [mongoose-cpp](https://github.com/Gregwar/mongoose-cpp) [mongoose](https://github.com/cesanta/mongoose)
 
 ### Pose
