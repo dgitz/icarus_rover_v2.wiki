@@ -8,13 +8,14 @@ As GitHub Issues list does not support issue prioritization, the following proce
 # Feature Request
 ## PRIORITIZED BACK LOG 
 1. Create rosbag helper script
-1. Bucket Node
-    * Analog sensor driver
-    * Bucket motor actuator driver
-    * Bucket Kinematics
 1. Wi-Fi on TestBench
 
 ## BACK LOG 
+### Implement
+* Analog sensor driver
+* Bucket motor actuator driver
+* Bucket Kinematics
+
 ### Configuration
 * Create webserver for config management [mongoose-cpp](https://github.com/Gregwar/mongoose-cpp) [mongoose](https://github.com/cesanta/mongoose)
 
