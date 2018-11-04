@@ -17,7 +17,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Bucket Kinematics
 
 ### Configuration
-* Create webserver for config management [mongoose-cpp](https://github.com/Gregwar/mongoose-cpp) [mongoose](https://github.com/cesanta/mongoose)
+* Read xml config files and show status of devices in diagnostics page
+* Update/modify xml config files from config page and sync to all appropriate devices
 
 ### Pose
 * IMU Reset and Diagnostics
