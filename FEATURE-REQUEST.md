@@ -35,6 +35,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
   * Define: LED's, LCD's,Speakers,buzzer,etc.
 * Support TestBench Mode
 * Develop Power Monitoring/Reporting Functionality
+* Task Monitoring/control
 
 ### Architecture
 * Pin Input/Output should be individually published
