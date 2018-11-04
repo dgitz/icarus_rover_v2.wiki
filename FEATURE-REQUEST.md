@@ -15,6 +15,9 @@ As GitHub Issues list does not support issue prioritization, the following proce
 1. Wi-Fi on TestBench
 
 ## BACK LOG 
+###Configuration
+* Create webserver for config management
+
 ### Pose
 * IMU Reset and Diagnostics
 * Update IMU code to rotate acc data by mounting angle offsets
