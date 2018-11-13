@@ -16,6 +16,11 @@ All devices that can support these color combinations and be actively controlled
 ## Item Operation Colors (IOC)
 Individual Devices that have their own color outputs but are not directly controlled by the application are defined here.  These are devices such as Motor Controllers, ControlModules, etc.
 
+# Audio
+## Noises
+
+## Voice
+
 # Diagnostic Definition
 The ICARUS Rover Diagnostics are Messages defined by 6 Fields and an optional Message.
 
