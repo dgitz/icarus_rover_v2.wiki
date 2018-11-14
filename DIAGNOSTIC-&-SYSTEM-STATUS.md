@@ -20,7 +20,3 @@ Individual Devices that have their own color outputs but are not directly contro
 ## Noises
 
 ## Voice
-
-# Other Indicators
-## UI-DriverStation
-## UI-DiagnosticsUI
