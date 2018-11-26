@@ -4,6 +4,13 @@
 # Device Driver Testing Programs
 
 # Program Profiling
+## CPU and RAM Usage
+1. Launch the System
+2. Open a new terminal and type:
+> cd ~/bags/
+> mkdir <DATE> && cd <DATE>
+> rosbag record -a
+## Function Calls
 In each ROS Node Launch file that should be profiles, insert the tags:
 
 > launch-prefix="valgrind --tool=callgrind --callgrind-out-file='callgrind.listener.%p' " 
