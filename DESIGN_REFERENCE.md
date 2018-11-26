@@ -1,3 +1,6 @@
+# Code Standards
+[Code Standards](https://www.dropbox.com/s/v8lcq53e2ob6ej5/CodingStandards.docx?dl=0)
+
 # Design Principles
 
 This document details all design best-practices and standards for the ICARUS Rover V2.
