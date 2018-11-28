@@ -18,7 +18,7 @@ This document details all design best-practices and standards for the ICARUS Rov
   * Angle: Degrees
 
 # Variables/Enums
-"0" values (including false) should never be used as a "good" condition, due to their being initialized by default to 0 in most applications.  For enums: 0 should be used as an UNDEFINED state.  For boolean values, where possible false values as a return should be an error state.  For integer values, where possible 0 values as a return should be an error state.
+"0" values (including false) should rarely be used as a "good" condition, due to their being initialized by default to 0 in most applications.  If this implementation is required, it should be very clear.  For enums: 0 should be used as an UNDEFINED state.  For boolean values, where possible false values as a return should be an error state.  For integer values, where possible 0 values as a return should be an error state.
 
 # Timing
 All Compute Modules and Controller Modules should be time synchronized in ROS via chrony and a GPS Receiver.
