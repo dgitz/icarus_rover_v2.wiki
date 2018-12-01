@@ -56,5 +56,6 @@ Instructions
 
   `logger->log_fatal("");`
   
-  `logger->log_diagnostic(icarus_rover_v2::diagnostic);
+  `logger->log_diagnostic(icarus_rover_v2::diagnostic);`
+
 # References
