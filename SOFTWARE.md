@@ -58,4 +58,6 @@ Instructions
   
   `logger->log_diagnostic(icarus_rover_v2::diagnostic);`
 
+The Logger will also print to the console, in appropriate color, based on the verbosity setting.
+
 # References
