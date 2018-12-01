@@ -25,6 +25,6 @@ Then run:
 > launch-prefix="xterm -e gdb --args"
 2. When new window opens, type: "start" and press enter, and then type: "c" and press enter.
 3. To find where the program coredumps, type "bt"
-4. To add a breakpoint, type "break <Class>::Function
+4. To add a breakpoint, type "break <Class>::<Function> :<LINENUMBER>
 
 # References
