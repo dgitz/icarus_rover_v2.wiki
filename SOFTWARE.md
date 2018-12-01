@@ -16,11 +16,10 @@ If the parameter "require_pps_to_start" is set to "true", the node will not run 
 Pulse Per Second.  The topic "/pps" is a 1 Hz signal that any node can listen to.  
 
 ### Timed Loops
- * Very Fast Loop: 1000 Hz
- * Fast Loop: 100 Hz
- * Medium Loop: 10 Hz
- * Slow Loop: 1 Hz
- * Very Slow Loop: 0.1 Hz
+ * 10 Hz Loop
+ * 1 Hz Loop
+ * 0.1 Hz Loop
+ * 0.01 Hz Loop
 
 ## Resources Used
 Each node will report its PID, CPU Usage (in %) and RAM Usage (in MegaBytes).
@@ -56,4 +55,6 @@ Instructions
   `logger->log_error("");`
 
   `logger->log_fatal("");`
+  
+  `logger->log_diagnostic(icarus_rover_v2::diagnostic);
 # References
