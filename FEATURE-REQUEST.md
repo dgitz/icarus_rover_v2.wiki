@@ -48,7 +48,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Support Task Types: Hardware,Computation,etc.
 * Implement pps and NTP server architecture
 * Have stopSystem and launchSystem in GUI
-* Add process logging to get ram and cpu usage for each process on a device
 * Sync in Parallel
 * Support many capabilities of a Device
 * Be able to input a formatted c string to log
@@ -58,6 +57,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Make CMakeLists file dependent only on architecture, not device (i.e. store in eROS repo)
 * Resolve build warnings: arm-linux-gnueabihf/libconsole_bridge.so, may conflict with libboost_thread.so.1.55.0
 * Cross compile Raspberry Pi: https://github.com/HesselM/rpicross_notes
+* Build on Pi Build Server
 
 
 ### Simulation
