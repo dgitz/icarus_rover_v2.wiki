@@ -7,9 +7,9 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 ## PRIORITIZED BACK LOG 
-1. Create rosbag helper script
-1. Wi-Fi on TestBench
-
+1. Meet Diagnostic Spec: Transmission/Logging Rates
+1. Meet Diagnostic Spec: Colors
+1. Pin Input/Output should be individually published
 ## BACK LOG 
 ### Implement
 * Analog sensor driver
@@ -35,13 +35,10 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Support TestBench Mode
 * Develop Power Monitoring/Reporting Functionality
 * Task Monitoring/control
-* Meet Diagnostic Spec: Colors
 * Meet Diagnostic Spec: Sounds
-* Meet Diagnostic Spec: Transmission/Logging Rates
 * Monitor free storage space
 
 ### Architecture
-* Pin Input/Output should be individually published
 * 2-way Sync config files based on timestamp modified
 * Fast Boot
 * Update launch files from DeviceFile
