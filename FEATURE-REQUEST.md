@@ -7,7 +7,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 ## PRIORITIZED BACK LOG 
-1. Meet Diagnostic Spec: Transmission/Logging Rates
 1. Meet Diagnostic Spec: Colors
 1. Pin Input/Output should be individually published
 ## BACK LOG 
