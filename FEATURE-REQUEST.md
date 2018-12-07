@@ -56,7 +56,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Resolve build warnings: arm-linux-gnueabihf/libconsole_bridge.so, may conflict with libboost_thread.so.1.55.0
 * Cross compile Raspberry Pi: https://github.com/HesselM/rpicross_notes
 * Build on Pi Build Server
-
+* Support Analog Input
+* Support Sonar Input
 
 ### Simulation
 * Scout Simulator
