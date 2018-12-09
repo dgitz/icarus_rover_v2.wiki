@@ -8,9 +8,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 # Feature Request
 ## PRIORITIZED BACK LOG 
 1. Implement pps and NTP server architecture
-1. Build on Pi Build Server
-  * Make CMakeLists file dependent only on architecture, not device (i.e. store in eROS repo)
-  * Resolve build warnings: arm-linux-gnueabihf/libconsole_bridge.so, may conflict with libboost_thread.so.1.55.0
+
 ## BACK LOG 
 ### Implement
 * Analog sensor driver
