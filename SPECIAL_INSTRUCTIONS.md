@@ -1,3 +1,22 @@
+# Sync Software and Build
+## Sync to Build Server, Build, and deploy config/binaries to Robot
+From Dev Computer do:
+1. cd ~/
+1. ./scripts/syncSoftware.py -s buildserver -d BuildServer1
+Open another Terminal and do:
+1. ssh robot@BuildServer1
+1. cd catkin_ws
+1. catkin_make
+Open another Terminal and do:
+1. ssh robot@BuildServer1
+1. cd ~/
+1. ./scripts/syncSoftware.py -s all
+
+## Sync config to Robot
+From Dev Computer do:
+1. cd ~/
+1. ./scripts/syncSoftware.py -s all
+
 # SD Card 
 ## Format SD Card
 1. run: df -h.  See what devices are present
