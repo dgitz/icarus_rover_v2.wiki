@@ -7,7 +7,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 ## PRIORITIZED BACK LOG 
-1. Implement pps and NTP server architecture
 
 ## BACK LOG 
 ### Implement
