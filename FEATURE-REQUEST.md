@@ -22,7 +22,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 ### Pose
 * IMU Reset and Diagnostics
-* Update IMU code to rotate acc data by mounting angle offsets
 * Update Pose Node to combine multiple IMU Streams
 * Update IMU code to use optional filtering.
 * Develop Pose
