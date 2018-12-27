@@ -45,6 +45,12 @@ z: Up
 <a href="https://www.codecogs.com/eqnedit.php?latex=\theta" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\theta" title="\theta" /></a>: Yaw
 
 ## Orientation
+## Roll
+Following the Right Hand Rule, positive Roll movements are to the Left.
+
+## Pitch
+Following the Right Hand Rule, positive Pitch movements are Down.
+
 ### Heading
 The orientation of the Rover relative to True North. Whenever the term "Heading" is used, this equates to the standard Compass Heading Definition:
 * North: 0/360 Degrees
