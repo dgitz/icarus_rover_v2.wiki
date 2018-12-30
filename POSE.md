@@ -4,7 +4,8 @@ The Rover Pose Subsystem currently consists of the following sensors:
  * 2 9DOF IMU's installed on the Left and Right of the Rover
 
 # Architecture
-https://www.dropbox.com/s/6fulwagtlpl58q5/PoseModel.png?dl=0
+![](https://www.dropbox.com/s/6fulwagtlpl58q5/PoseModel.png?raw=1)
+
 A multiple-stage Kalman filter will be developed to compute the Rover Pose.  2 IMU's are used to counter the effect of IMU Gyro bias when integrating the output of the IMU Rotation Rate sensor values.
 
 [Pose Documentation](https://www.dropbox.com/s/bfxc9m92i24nuum/Pose.docx?dl=0)
