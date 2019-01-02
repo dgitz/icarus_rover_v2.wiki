@@ -23,8 +23,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 ### Pose
 * IMU Reset and Diagnostics
 * Update Pose Node to combine multiple IMU Streams
-* Update IMU code to use optional filtering.
-* Develop Pose
 
 ### Safety and Diagnostics
 * Remote EStop: [Sparkfun SAMD21 PRO RF](https://learn.sparkfun.com/tutorials/sparkfun-samd21-pro-rf-hookup-guide?_ga=2.42428770.652670281.1540806863-2080210690.1540806863&_gac=1.14353093.1540806863.CjwKCAjwvNXeBRAjEiwAjqYhFos3rHAWod5acpqdTc9DgcGEAWagfPK6QFF5ySHjwMOFbobQrCPIYBoCa-sQAvD_BwE) or _maybe_ [XBee Pro Series 1](https://www.sparkfun.com/products/8710)
