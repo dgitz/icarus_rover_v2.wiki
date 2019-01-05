@@ -9,6 +9,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 ## PRIORITIZED BACK LOG 
 1. Drive Base fabrication
 1. Build Server Project Box
+1. Auto-backup Images
+1. Weekly auto-builds
 
 
 ## BACK LOG 
