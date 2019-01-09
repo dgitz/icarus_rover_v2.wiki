@@ -8,7 +8,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 # Feature Request
 ## PRIORITIZED BACK LOG 
 1. Drive Base fabrication
-1. Auto-backup Images
+1. Stats on IMU Driver from log data
 
 ## BACK LOG 
 ### Implement
