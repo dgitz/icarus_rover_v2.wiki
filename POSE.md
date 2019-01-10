@@ -5,4 +5,12 @@
 
 [Pose Documentation](https://www.dropbox.com/s/bfxc9m92i24nuum/Pose.docx?dl=0)
 
+# Improvement Ideas
+* EA for tuning Filter parameters
+* Remove bias from IMU Acc
+* Low Pass Filter on outputs
+* Pan/Tilt Assembly for "Truth" of IMU Rotation"
+  * https://www.robotshop.com/en/charmed-labs-pan-tilt-kit-pixy-2-cmucam5-image-sensor.html
+  * https://www.servocity.com/spt200
+  * 
 # Reference
