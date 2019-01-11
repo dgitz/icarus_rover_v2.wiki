@@ -1,12 +1,12 @@
 # Building a ROS Package from Source
-``cd ~/catkin_ws/src
+> cd ~/catkin_ws/src
 
-``git clone https://github.com/$organisation/$package.git
+> git clone https://github.com/$organisation/$package.git
 
-``cd ..
+> cd ..
 
-``rosdep update
+> rosdep update
 
-``rosdep install --from-paths src/ --ignore-src --rosdistro indigo``
+> rosdep install --from-paths src/ --ignore-src --rosdistro indigo``
 
-``catkin_make
+> catkin_make
