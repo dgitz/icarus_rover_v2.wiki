@@ -7,6 +7,7 @@
 
 # Improvement Ideas
 * EA for tuning Filter parameters
+* Jerk limits on IMU Data
 * Remove bias from IMU Acc
 * Low Pass Filter on outputs
 * Pan/Tilt Assembly for "Truth" of IMU Rotation"
