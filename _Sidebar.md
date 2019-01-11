@@ -29,4 +29,5 @@
   * Arduino Code
 * [Rover Concept](https://github.com/dgitz/icarus_rover_v2/wiki/CONCEPT)
 * [Brainstorm](https://github.com/dgitz/icarus_rover_v2/wiki/BRAINSTORM)
+* [Tutorials](https://github.com/dgitz/icarus_rover_v2/wiki/TUTORIALS)
 
