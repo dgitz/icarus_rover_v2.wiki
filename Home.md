@@ -16,8 +16,8 @@ Welcome to the landing page for the ICARUS Rover v2.  This project is an extensi
 1. Design Frame + Drivetrain --> COMPLETE
 1. Build Robot
 1. Describe Kinematics of Bucket based on angle sensors
-1. Write device drivers and test all elections components on Test-Board
-1. Test Drive power electronics on Test-Stand
+1. Write device drivers and test all electronic components on Test-Board --> COMPLETE
+1. Test Drive power electronics on Test-Stand 
 1. Develop software to support Remote Control operation of Drive Train
 
 # References
