@@ -1,13 +1,17 @@
 # Overview
 
-# IMU
+# IMU Calibration
 
-## Accelerometer
+## Test Apparatus
 
-## Gyroscope
+## Sensors
 
-## Magnetometer
+### Accelerometer
 
-# Encoder
+### Gyroscope
+
+### Magnetometer
+
+## Encoder
 
 # References
