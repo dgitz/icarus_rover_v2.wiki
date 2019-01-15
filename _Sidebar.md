@@ -21,6 +21,7 @@
   * [Power](https://github.com/dgitz/icarus_rover_v2/wiki/POWER)
   * [Pose](https://github.com/dgitz/icarus_rover_v2/wiki/POSE)
   * [Sensor Array](https://github.com/dgitz/icarus_rover_v2/wiki/SENSOR_ARRAY)
+    * [Sensor Array Calibration](https://github.com/dgitz/icarus_rover_v2/wiki/SENSOR_ARRAY_CALIBRATION)
 * Components
   * [Control Modules](https://github.com/dgitz/icarus_rover_v2/wiki/CONTROLMODULE)
   * [Sensors](https://github.com/dgitz/icarus_rover_v2/wiki/SENSORS)
