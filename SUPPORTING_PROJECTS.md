@@ -6,6 +6,7 @@ There are various projects that support the Scout, many developed by myself.  He
  * [icarus_gui](https://github.com/dgitz/icarus_gui): branch: master
  * [DriverStation](https://github.com/dgitz/DriverStation): branch: master
  * [icarus_board](https://github.com/dgitz/icarus_board): branch: master
+ * [icarus_sim](https://github.com/dgitz/icarus_sim): branch: master
  * CameraPanTilt
  * PoseTrack
 
