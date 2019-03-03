@@ -7,8 +7,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 ## PRIORITIZED BACK LOG 
-1. Drive Base fabrication
-1. Stats on IMU Driver from log data
+1. Model Scout in Gazebo
 
 ## BACK LOG 
 ### Implement
@@ -18,6 +17,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 ### Configuration
 
+### Fabrication
+* Drive Base fabrication
 
 ### Pose
 * IMU Reset and Diagnostics
@@ -50,7 +51,10 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Support Sonar Input
 
 ### Simulation
-* Scout Simulator
+* Launch simulation in normal launch process
+* Implement Simulated IMU's
+* Implement Simulated Encoders
+* Connect Driver Station to Gazebo with physics model 
 
 ### Controls
 * PID Tuning in GUI
@@ -68,6 +72,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Read xml config files and show status of devices in diagnostics page
 * Update/modify xml config files from config page and sync to all appropriate devices
 
+### Sensors
+* Stats on IMU Driver from log data
 
 
 
