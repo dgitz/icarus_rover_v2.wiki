@@ -7,7 +7,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 ## PRIORITIZED BACK LOG 
-1. Launch simulation in normal launch process
+1. Implement Simulated IMU's
 
 ## BACK LOG 
 ### Implement
@@ -51,7 +51,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Support Sonar Input
 
 ### Simulation
-* Implement Simulated IMU's
 * Implement Simulated Encoders
 * Connect Driver Station to Gazebo with physics model 
 * Model power/battery system
