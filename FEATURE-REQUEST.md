@@ -7,7 +7,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 ## PRIORITIZED BACK LOG 
-1. Model Scout in Gazebo
 1. Launch simulation in normal launch process
 
 ## BACK LOG 
