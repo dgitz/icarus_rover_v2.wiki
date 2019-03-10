@@ -5,6 +5,7 @@
 
 # Simulation (Placeholder for now)
 > #cd ~/catkin_ws/src/icarus_sim/worlds
+
 > #gazebo foundation.world
 
 # References
