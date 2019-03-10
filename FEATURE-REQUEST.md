@@ -8,6 +8,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 # Feature Request
 ## PRIORITIZED BACK LOG 
 1. Model Scout in Gazebo
+1. Launch simulation in normal launch process
 
 ## BACK LOG 
 ### Implement
@@ -51,10 +52,13 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Support Sonar Input
 
 ### Simulation
-* Launch simulation in normal launch process
 * Implement Simulated IMU's
 * Implement Simulated Encoders
 * Connect Driver Station to Gazebo with physics model 
+* Model power/battery system
+* Add Command Simulator: Drive Commands
+* Add Camera Assembly + Camera Sensor
+* Implement Bucket Control
 
 ### Controls
 * PID Tuning in GUI
