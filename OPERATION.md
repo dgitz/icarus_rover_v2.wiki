@@ -4,9 +4,9 @@
 [Operating Instructions](https://www.dropbox.com/s/0xijzl3jydtbo6u/Operation.docx?dl=0)
 
 # Simulation (Placeholder for now)
-> cd ~/catkin_ws/src/icarus_sim/worlds
+> cd ~/catkin_ws
 
-> gazebo foundation.world
+> roslaunch icarus_sim simworld.launch
 
 # References
 
