@@ -51,6 +51,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Support Sonar Input
 
 ### Simulation
+* Publish simulated pose
 * Implement Simulated Encoders
 * Connect Driver Station to Gazebo with physics model 
 * Model power/battery system
