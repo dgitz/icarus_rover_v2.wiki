@@ -7,7 +7,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 ## PRIORITIZED BACK LOG 
-1. Implement Simulated IMU's
+1. Change Publisher/Subscriber for Actuators to individual topics instead of PwmOutput...
 
 ## BACK LOG 
 ### Implement
