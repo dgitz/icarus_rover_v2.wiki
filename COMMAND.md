@@ -12,6 +12,21 @@ The Command System is responsible for telling the Rover what to do.  This includ
 * Logging all relavant information
 * Initializing its Webserver for Remote Access
 
+# Scripting
+The Robot is capable of reading script files and executing supported commands. The following supported commands are:
+* STOP MOVEMENT
+* ARM ROBOT
+* DRIVE COMMAND
+
+Each Script Command must be specified in the following format:
+<COMMAND>,<START TIME>,<DURATION/COUNT>,OPTION 1, OPTION 2
+* The <START TIME> field is when, in seconds, the robot should begin executing this command.
+* The <DURATION/COUNT> field is used to determine how long to execute this command.  If this value is higher than 0, this command will be executed for this period of time.  If this value is less than 0, the command will be executed the rounded number of times specified.  And if this value is very close to 0 ( < abs(0.01) ) the command will be executed until the next command is started.
+* <OPTION 1-N>:
+  * DRIVE COMMAND: Option 1 = The Forward Velocity Throttle in Percentage, ranging from -100.0 to 100.0
+                   Option 2 = The Rotate Z Axis Rate in Percentage, ranging from -100.0 to 100.0
+  * Others: Not Supported
+
 # ToDo
  * Power-On Calibration (POC)
  * Power-On Self-Test (POST)
