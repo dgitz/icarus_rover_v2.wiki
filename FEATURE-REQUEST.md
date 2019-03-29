@@ -15,6 +15,11 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Bucket motor actuator driver
 * Bucket Kinematics
 
+### Calibration
+* Create Calibration GUI
+* Support manual servo control
+* Support servo sequence controls (rates, sequential/parallel updates)
+
 ### Configuration
 
 ### Fabrication
