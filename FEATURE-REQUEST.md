@@ -16,7 +16,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Bucket Kinematics
 
 ### Calibration
-* Support manual servo control
 * Support servo sequence controls (rates, sequential/parallel updates)
 
 ### Configuration
