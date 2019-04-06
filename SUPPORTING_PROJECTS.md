@@ -1,6 +1,7 @@
 # Summary
 There are various projects that support the Scout, many developed by myself.  Here is a listing:
  * Component Database
+ * [icarus config](https://github.com/dgitz/icarus_config.git): branch: master
  * [icarus_rover_v2](https://github.com/dgitz/icarus_rover_v2): branch: master
  * [eROS](https://github.com/dgitz/eROS): branch: development
  * [icarus_gui](https://github.com/dgitz/icarus_gui): branch: master
