@@ -57,6 +57,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Implement data logger
 * Data logger writes to flash drive if available
 * Data log snapshots
+* Task Logger writes to RAM instead of SD Card (and periodic flush).
 
 ### Simulation
 * Model real sensors, locations, etc in simulated model
