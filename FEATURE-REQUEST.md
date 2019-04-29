@@ -16,7 +16,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Bucket Kinematics
 
 ### Calibration
-* Support servo sequence controls (rates, sequential/parallel updates)
+
 
 ### Configuration
 
@@ -24,9 +24,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Drive Base fabrication
 
 ### Pose
-* IMU Reset and Diagnostics
-* Update Pose Node to combine multiple IMU Streams
-* IMU Pitch,Roll,Yaw Mounting Angle Offset Computation
 * IMU Calibration
 
 ### Safety and Diagnostics
@@ -90,5 +87,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Stats on IMU Driver from log data
 * Import IMU Calibration data into Simulated IMU's in Gazebo
 * Log IMU Temperature (PN: 110015)
+* IMU Reset and Diagnostics
+* IMU Pitch,Roll,Yaw Mounting Angle Offset Computation
+
 
 
