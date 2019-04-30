@@ -7,7 +7,9 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 ## PRIORITIZED BACK LOG 
-
+### Sensor
+* Log IMU Temperature (PN: 110015)
+* IMU Reset and Diagnostics
 
 ## BACK LOG 
 ### Implement
@@ -86,8 +88,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 ### Sensors
 * Stats on IMU Driver from log data
 * Import IMU Calibration data into Simulated IMU's in Gazebo
-* Log IMU Temperature (PN: 110015)
-* IMU Reset and Diagnostics
 * IMU Pitch,Roll,Yaw Mounting Angle Offset Computation
 
 
