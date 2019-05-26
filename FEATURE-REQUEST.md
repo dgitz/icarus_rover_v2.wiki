@@ -59,7 +59,11 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Build Server does a clean build each day.  See: https://answers.ros.org/question/188982/message-headers-wont-build-first/
 
 ### Infrastructure
-* Data log snapshots
+* Data log snapshots, including:
+  * RAM/CPU usage for each device
+  * Collects output logs
+  * Index files to strip data logs
+  * Collects other log files as appropriate
 * Task Logger writes to RAM instead of SD Card (and periodic flush).
 * Data Logger generates zip of config files.
 
