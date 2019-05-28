@@ -1,7 +1,7 @@
 # Overview
 
 As GitHub Issues list does not support issue prioritization, the following process for Software Management will be used.
-1. Any bugs will be submitted to the appropriate Repo Issues List.
+1. Any bugs will be submitted to the icarus_rover_v2 BUG list (some bugs will be archived).
 2. Any actively worked User Stories will be submitted to the appropriate Repo Issues List.
 3. Any User Stories not actively worked will be listed in this document, and prioritized here.  This list is repo-independent.
 
