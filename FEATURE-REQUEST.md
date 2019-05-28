@@ -8,11 +8,9 @@ As GitHub Issues list does not support issue prioritization, the following proce
 # Feature Request
 ## PRIORITIZED BACK LOG 
 ### Safety and Diagnostics
-* Meet Diagnostic Spec: Messages and Icons
 
 ### Sensor
 * Log IMU Temperature (PN: 110015)
-* IMU Reset and Diagnostics
 
 ## BACK LOG 
 ### Implement
