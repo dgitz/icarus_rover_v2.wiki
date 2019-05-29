@@ -65,6 +65,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Task Logger writes to RAM instead of SD Card (and periodic flush).
 * Data Logger generates zip of config files.
 * Generate analysis scripts to check system stability (CPU,RAM,diagnostics,disk space,etc).
+* Support live log level changing
 
 ### Simulation
 * Model real sensors, locations, etc in simulated model
