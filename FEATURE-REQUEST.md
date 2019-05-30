@@ -11,6 +11,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 ### Sensor
 * Log IMU Temperature (PN: 110015)
+* Stats on IMU Driver from log data
 
 ## BACK LOG 
 ### Implement
@@ -94,7 +95,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Update/modify xml config files from config page and sync to all appropriate devices
 
 ### Sensors
-* Stats on IMU Driver from log data
 * Import IMU Calibration data into Simulated IMU's in Gazebo
 * IMU Pitch,Roll,Yaw Mounting Angle Offset Computation
 
