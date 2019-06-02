@@ -10,7 +10,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 ### Safety and Diagnostics
 
 ### Sensor
-* Log IMU Temperature (PN: 110015)
 * Stats on IMU Driver from log data
 
 ## BACK LOG 
