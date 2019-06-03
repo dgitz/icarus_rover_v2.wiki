@@ -10,6 +10,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 ### Safety and Diagnostics
 
 ### Sensor
+* Import IMU Calibration data into Simulated IMU's in Gazebo
 * Stats on IMU Driver from log data
 
 ## BACK LOG 
@@ -88,7 +89,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Update/modify xml config files from config page and sync to all appropriate devices
 
 ### Sensors
-* Import IMU Calibration data into Simulated IMU's in Gazebo
 * IMU Pitch,Roll,Yaw Mounting Angle Offset Computation
 
 
