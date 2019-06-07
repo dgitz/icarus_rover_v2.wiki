@@ -51,7 +51,9 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Report Active Scenario in UI
 * Ping Devices from UI
 * Add charts for RAM/CPU Usage
-* Cross compile Raspberry Pi: https://github.com/HesselM/rpicross_notes
+* Cross compile Raspberry Pi: 
+    * https://github.com/HesselM/rpicross_notes
+    * https://medium.com/@tahsincankose/cross-compiling-ros-project-for-arm-263642b405ac
 * Support Analog Input
 * Support Sonar Input
 * Build Server does a clean build each day.  See: https://answers.ros.org/question/188982/message-headers-wont-build-first/
