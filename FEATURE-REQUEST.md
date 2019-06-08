@@ -20,7 +20,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Bucket Kinematics
 
 ### Calibration
-
+* IMU Magnetometer Calibration
+* IMU Mounting Angle Offset Calibration
 
 ### Configuration
 
