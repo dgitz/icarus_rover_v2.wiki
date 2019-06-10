@@ -53,3 +53,6 @@ python image_retraining/retrain.py --random_crop 5 --random_scale 5 --random_bri
 tensorboard --logdir /tmp/retrain_logs
 ```
 and open Firefox, and navigate to http://127.0.0.1:6006
+
+# GIT
+git ls-files --deleted -z | xargs -0 git rm 
