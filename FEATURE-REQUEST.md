@@ -91,8 +91,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Read xml config files and show status of devices in diagnostics page
 * Update/modify xml config files from config page and sync to all appropriate devices
 
-### Sensors
-* IMU Pitch,Roll,Yaw Mounting Angle Offset Computation
 
 
 
