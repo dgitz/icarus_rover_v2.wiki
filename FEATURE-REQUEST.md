@@ -66,6 +66,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Support live log level changing (see imu_node for example).
 
 ### Simulation
+* Model Drivetrain
 * Model real sensors, locations, etc in simulated model
 * Publish simulated pose
 * Implement Simulated Encoders
