@@ -10,8 +10,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 ### Safety and Diagnostics
 
 ### Sensor
-* Import IMU Calibration data into Simulated IMU's in Gazebo
-* Stats on IMU Driver from log data
 
 ## BACK LOG 
 ### Implement
