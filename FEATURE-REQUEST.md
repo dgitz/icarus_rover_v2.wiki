@@ -65,12 +65,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 ### Simulation
 * Model Drivetrain
-* Model real sensors, locations, etc in simulated model
-* Publish simulated pose
-* Implement Simulated Encoders
 * Connect Driver Station to Gazebo with physics model 
 * Model power/battery system
-* Add Command Simulator: Drive Commands
 * Add Camera Assembly + Camera Sensor
 * Implement Bucket Control
 
