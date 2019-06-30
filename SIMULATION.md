@@ -41,18 +41,6 @@ Use the Keyboard to drive the robot.  Current supported Commands:
 1. Export object as .dae
 1. Overwrite object in models/scout/ with this new .dae
 
-# Simulated Sensors
-## Imus
-
-## Encoders
-
-## Ultrasonic sensors
-
-## Bucket Angle Sensors
-
-## Camera
-
-
 # References
 http://gazebosim.org/tutorials?tut=guided_i2
 
