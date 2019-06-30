@@ -17,6 +17,18 @@ This allows the following:
  * Development of Control Algorithms (PID Tuning)   
 
 # Operation
+## Launch
+To start simulation do the following:
+`cd ~/catkin_ws`
+`roslaunch icarus_sim simworld.launch`
+
+## Usage
+Use the Keyboard to drive the robot.  Current supported Commands:
+* UP Arrow: Increase Throttle
+* DOWN Arrow: Decrease Throttle
+* LEFT Arrow: Decrease Steer
+* RIGHT Arrow: Increase Steer
+* ENTER Key: Set User Values to 0
 
 # Configuration
 
