@@ -64,9 +64,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Support live log level changing (see imu_node for example).
 
 ### Simulation
-* Model Drivetrain
 * Connect Driver Station to Gazebo with physics model 
-* Model power/battery system
 * Add Camera Assembly + Camera Sensor
 * Implement Bucket Control
 
