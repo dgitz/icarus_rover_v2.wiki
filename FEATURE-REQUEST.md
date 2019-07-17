@@ -7,9 +7,9 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 # Feature Request
 ## PRIORITIZED BACK LOG 
-### Safety and Diagnostics
-
-### Sensor
+### Documentation
+* Update config strategy
+* Device Connections & diagrams
 
 ## BACK LOG 
 ### Implement
