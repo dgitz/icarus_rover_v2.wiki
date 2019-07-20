@@ -11,7 +11,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Motor protection circuit?  Auto-shutdown (no SW) based on position sensor feedback.
 ### Documentation
 * Update config strategy
-* Device Connections & diagrams
 
 ## BACK LOG 
 ### Implement
