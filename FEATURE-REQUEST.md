@@ -11,7 +11,15 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Motor protection circuit?  Auto-shutdown (no SW) based on position sensor feedback.
 ### Documentation
 * Update config strategy
+* Update command strategy
 
+--- SORT THESE ---
+- Update template node to have examples of different implementation features from other nodes.
+- Launch nodes from different packages
+- task monitor should read from node config file instead of running nodes
+- task monitor should report device info (CPU usage, RAM, disk usage, etc) and should probably be renamed to system monitor
+- Launch auxilliary tasks from node config file (command line processes).  Should also be capable of reporting process statisics (if it's running, usage info, etc) in ROS format to system monitor node.
+- System monitor node can stop/restart other nodes
 ## BACK LOG 
 ### Implement
 * Analog sensor driver
