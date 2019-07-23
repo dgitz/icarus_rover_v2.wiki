@@ -26,7 +26,7 @@ Then run:
 
 # Core Dumps
 1. In the Node that is crashing add to the launch file launch tag:
-> launch-prefix=gdb -ex run --args"
+> launch-prefix="gdb -ex run --args"
 3. To find where the program coredumps, type "bt"
 4. To add a breakpoint, type "break <Class>::<Function> :<LINENUMBER>
 
