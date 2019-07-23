@@ -124,4 +124,4 @@ Each Task running on the Rover will publish Diagnostic Messages.  Additionally a
 
 # Manual Commands
 ## SNAPSHOT
-rostopic pub --once /command eros/command '{Command: <ROVERCOMMAND_GENERATESNAPSHOT>,Option1: <ROVERCOMMAND_SNAPSHOT_CLEARALL;ROVERCOMMAND_SNAPSHOT_NEWSNAPSHOT>}'
+``rostopic pub --once /command eros/command '{Command: <ROVERCOMMAND_GENERATESNAPSHOT>,Option1:<ROVERCOMMAND_SNAPSHOT_CLEARALL;ROVERCOMMAND_SNAPSHOT_NEWSNAPSHOT>}'
