@@ -121,3 +121,7 @@ There are 4 Levels of Diagnostic Scans:
   * Purpose: Runs complete state machine testing.  
 
 Each Task running on the Rover will publish Diagnostic Messages.  Additionally a Controller Diagnostics Task will run on each Controller Board that monitors CPU usage, RAM usage and network throughput.  A Central Diagnostics Task will run on the Robot Controller that monitors all Diagnostic messages.
+
+# Manual Commands
+## SNAPSHOT
+rostopic pub --once /command eros/command '{Command: <ROVERCOMMAND_GENERATESNAPSHOT>,Option1: <ROVERCOMMAND_SNAPSHOT_CLEARALL;ROVERCOMMAND_SNAPSHOT_NEWSNAPSHOT>}'
