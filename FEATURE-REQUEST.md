@@ -13,13 +13,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Update config strategy
 * Update command strategy
 
---- SORT THESE ---
-- Update template node to have examples of different implementation features from other nodes.
-- Launch nodes from different packages
-- task monitor should read from node config file instead of running nodes
-- task monitor should report device info (CPU usage, RAM, disk usage, etc) and should probably be renamed to system monitor
-- Launch auxilliary tasks from node config file (command line processes).  Should also be capable of reporting process statisics (if it's running, usage info, etc) in ROS format to system monitor node.
-- System monitor node can stop/restart other nodes
 ## BACK LOG 
 ### Implement
 * Analog sensor driver
@@ -46,7 +39,13 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Meet Diagnostic Spec: Sounds
 * Monitor free storage space
 
-### Architecture
+### Infrastructure
+* Update template node to have examples of different implementation features from other nodes.
+* Task Logger writes to RAM instead of SD Card (and periodic flush).
+* Data Logger generates zip of config files.
+* Generate analysis scripts to check system stability (CPU,RAM,diagnostics,disk space,etc).
+* Support live log level changing (see imu_node for example).
+* Launch nodes from different packages
 * 2-way Sync config files based on timestamp modified
 * Fast Boot
 * Update launch files from DeviceFile
@@ -65,12 +64,9 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Support Analog Input
 * Support Sonar Input
 * Build Server does a clean build each day.  See: https://answers.ros.org/question/188982/message-headers-wont-build-first/
-
-### Infrastructure
-* Task Logger writes to RAM instead of SD Card (and periodic flush).
-* Data Logger generates zip of config files.
-* Generate analysis scripts to check system stability (CPU,RAM,diagnostics,disk space,etc).
-* Support live log level changing (see imu_node for example).
+* Task Monitor should report device info (CPU usage, RAM, disk usage, etc) and should probably be renamed to System Monitor
+* Launch auxilliary tasks from node config file (command line processes). Should also be capable of reporting process statisics (if it's running, usage info, etc) in ROS format to system monitor node.
+* System monitor node can stop/restart other nodes
 
 ### Simulation
 * Connect Driver Station to Gazebo with physics model 
