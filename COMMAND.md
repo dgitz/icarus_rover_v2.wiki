@@ -123,6 +123,22 @@ There are 4 Levels of Diagnostic Scans:
 Each Task running on the Rover will publish Diagnostic Messages.  Additionally a Controller Diagnostics Task will run on each Controller Board that monitors CPU usage, RAM usage and network throughput.  A Central Diagnostics Task will run on the Robot Controller that monitors all Diagnostic messages.
 
 # Manual Commands
-## SNAPSHOT
-``rostopic pub --once /command eros/command '{Command: <ROVERCOMMAND_GENERATESNAPSHOT>,Option1:<ROVERCOMMAND_SNAPSHOT_CLEARALL;ROVERCOMMAND_SNAPSHOT_NEWSNAPSHOT>}'
+``rostopic pub --once /command eros/command '{Command: <COMMANDCODE>,Option1:<OPTION1CODE>,Option2:<OPTION3CODE>,CommandText:<COMMANDTEXT>,Description:<DESCRIPTION>}'
 ``
+## RUN DIAGNOSTIC
+* COMMANDCODE: ROVERCOMMAND_RUNDIAGNOSTIC
+* OPTION1: Diagnostic Level to run
+* OPTION2: 
+* COMMANDTEXT: 
+
+## SNAPSHOT
+* COMMANDCODE: ROVERCOMMAND_GENERATESNAPSHOT
+* OPTION1: CLEAR SNAPSHOT,CREATE NEW SPAPSHOT
+* OPTION2: MANUAL CREATION,AUTO CREATION
+* COMMANDTEXT: JSON String that encodes the event that caused the snapshot creation
+
+## DEBUG LEVEL
+* COMMANDCODE: ROVERCOMMAND_SETDEBUGLEVEL
+* OPTION1: See: DiagnosticType definition
+* OPTION2: Numeric level
+* COMMANDTEXT: JSON String that encodes the event that caused the snapshot creation
