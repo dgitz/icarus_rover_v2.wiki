@@ -67,6 +67,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Task Monitor should report device info (CPU usage, RAM, disk usage, etc) and should probably be renamed to System Monitor
 * Launch auxilliary tasks from node config file (command line processes). Should also be capable of reporting process statisics (if it's running, usage info, etc) in ROS format to system monitor node.
 * System monitor node can stop/restart other nodes
+* Log uptime and load factor
 
 ### Simulation
 * Connect Driver Station to Gazebo with physics model 
