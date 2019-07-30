@@ -41,6 +41,8 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 ### Infrastructure
 * Update template node to have examples of different implementation features from other nodes.
+
+
 * Task Logger writes to RAM instead of SD Card (and periodic flush).
 * Data Logger generates zip of config files.
 * Generate analysis scripts to check system stability (CPU,RAM,diagnostics,disk space,etc).
@@ -68,6 +70,12 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Launch auxilliary tasks from node config file (command line processes). Should also be capable of reporting process statisics (if it's running, usage info, etc) in ROS format to system monitor node.
 * System monitor node can stop/restart other nodes
 * Log uptime and load factor
+* Enable heartbeat led
+* Enable system monitor web server/client
+* Enable vnc server/client
+* Enable system watchdog
+* Trigger snapshot from UI
+* Add camera image and camera video capture to snapshot
 
 ### Simulation
 * Connect Driver Station to Gazebo with physics model 
