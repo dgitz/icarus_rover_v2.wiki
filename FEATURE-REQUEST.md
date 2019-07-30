@@ -73,6 +73,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Enable vnc server/client
 * Trigger snapshot from UI
 * Add camera image and camera video capture to snapshot
+* Poll interface instead of callback?
 
 ### Simulation
 * Connect Driver Station to Gazebo with physics model 
