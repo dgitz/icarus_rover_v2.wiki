@@ -137,8 +137,8 @@ Each Task running on the Rover will publish Diagnostic Messages.  Additionally a
 * OPTION2: MANUAL CREATION,AUTO CREATION
 * COMMANDTEXT: JSON String that encodes the event that caused the snapshot creation
 
-## DEBUG LEVEL
-* COMMANDCODE: ROVERCOMMAND_SETDEBUGLEVEL
-* OPTION1: See: DiagnosticType definition
+## LOG LEVEL
+* COMMANDCODE: ROVERCOMMAND_SETLOGLEVEL
+* OPTION1: See: Diagnoastic Component definition.  Any node name/base node name that matches this component will change log levels.
 * OPTION2: Numeric level
-* COMMANDTEXT: JSON String that encodes the event that caused the snapshot creation
+* COMMANDTEXT: Node name to change (Optional).  Any node name/base node name that contains this data will change log levels.
