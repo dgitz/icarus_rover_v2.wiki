@@ -41,7 +41,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 
 ### Infrastructure
 * Update template node to have examples of different implementation features from other nodes.
-* Log uptime and load factor
 * Enable system watchdog
 * Enable system monitor web server/client
 * Task Logger writes to RAM instead of SD Card (and periodic flush).
