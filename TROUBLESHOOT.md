@@ -5,6 +5,10 @@
 Some nodes support more detailed logging when given the proper command.  For example, the following will tell all supported Nodes that publish Sensor topics to change their debug level to 1:
 `rostopic pub --once /command eros/command '{Command: 14,Option1: 4, Option2: 1}'`
 
+# System Resource Monitoring
+## Dashboard
+In a browser window, enter the URL: http://<DEVICE>:81
+
 # Device Driver Testing Programs
 
 # Program Profiling
