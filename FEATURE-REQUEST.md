@@ -40,6 +40,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Monitor free storage space
 
 ### Infrastructure
+* Enable Recovery Mode
 * Enable system watchdog
 * Task Logger writes to RAM instead of SD Card (and periodic flush).
 * Generate analysis scripts to check system stability (CPU,RAM,diagnostics,disk space,etc).
