@@ -123,7 +123,7 @@ There are 4 Levels of Diagnostic Scans:
 Each Task running on the Rover will publish Diagnostic Messages.  Additionally a Controller Diagnostics Task will run on each Controller Board that monitors CPU usage, RAM usage and network throughput.  A Central Diagnostics Task will run on the Robot Controller that monitors all Diagnostic messages.
 
 # Manual Commands
-``rostopic pub --once /command eros/command '{Command: <COMMANDCODE>,Option1:<OPTION1CODE>,Option2:<OPTION3CODE>,CommandText:<COMMANDTEXT>,Description:<DESCRIPTION>}'
+``rostopic pub --once /command eros/command '{Command: <COMMANDCODE>,Option1: <OPTION1CODE>,Option2: <OPTION2CODE>,CommandText: <COMMANDTEXT>,Description: <DESCRIPTION>}'
 ``
 ## RUN DIAGNOSTIC
 * COMMANDCODE: ROVERCOMMAND_RUNDIAGNOSTIC
