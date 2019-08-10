@@ -70,6 +70,9 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Add camera image and camera video capture to snapshot
 * Poll interface instead of callback?
 * Better database/PN support
+* Snapshot Improvements: 
+   - Snapshot progress
+   - Need to stop active data logger bag file before copying.
 
 ### Simulation
 * Connect Driver Station to Gazebo with physics model 
