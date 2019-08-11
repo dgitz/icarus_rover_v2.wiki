@@ -52,8 +52,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Have stopSystem and launchSystem in GUI
 * Sync in Parallel
 * Support many capabilities of a Device
-* Be able to input a formatted c string to log
-* Report Active Scenario in UI
 * Ping Devices from UI
 * Cross compile Raspberry Pi: 
     * https://github.com/HesselM/rpicross_notes
@@ -61,7 +59,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Support Analog Input
 * Support Sonar Input
 * Build Server does a clean build each day.  See: https://answers.ros.org/question/188982/message-headers-wont-build-first/
-* Task Monitor should report device info (CPU usage, RAM, disk usage, etc) and should probably be renamed to System Monitor
 * Launch auxilliary tasks from node config file (command line processes). Should also be capable of reporting process statisics (if it's running, usage info, etc) in ROS format to system monitor node.
 * System monitor node can stop/restart other nodes
 * Enable heartbeat led
@@ -70,9 +67,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Add camera image and camera video capture to snapshot
 * Poll interface instead of callback?
 * Better database/PN support
-* Snapshot Improvements: 
-   - Snapshot progress
-   - Need to stop active data logger bag file before copying.
 
 ### Simulation
 * Connect Driver Station to Gazebo with physics model 
