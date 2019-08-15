@@ -48,7 +48,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Update launch files from DeviceFile
 * Unit Test Nodes
 * Support Task Types: Hardware,Computation,etc.
-* Have stopSystem and launchSystem in GUI
+* Reboot system in DriverStation
 * Sync in Parallel
 * Support many capabilities of a Device
 * Ping Devices from UI
@@ -59,7 +59,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Support Sonar Input
 * Build Server does a clean build each day.  See: https://answers.ros.org/question/188982/message-headers-wont-build-first/
 * Launch auxilliary tasks from node config file (command line processes). Should also be capable of reporting process statisics (if it's running, usage info, etc) in ROS format to system monitor node.
-* System monitor node can stop/restart other nodes
 * Enable heartbeat led
 * Enable vnc server/client
 * Add camera image and camera video capture to snapshot
