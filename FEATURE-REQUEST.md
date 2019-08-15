@@ -37,7 +37,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Support TestBench Mode
 * Develop Power Monitoring/Reporting Functionality
 * Meet Diagnostic Spec: Sounds
-* Monitor free storage space
 
 ### Infrastructure
 * Enable Recovery Mode
