@@ -62,7 +62,6 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * System monitor node can stop/restart other nodes
 * Enable heartbeat led
 * Enable vnc server/client
-* Trigger snapshot from UI
 * Add camera image and camera video capture to snapshot
 * Poll interface instead of callback?
 
