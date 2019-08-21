@@ -46,18 +46,6 @@ Each Script Command must be specified in the following format:
 The device.xml file (LINK?) describes all the devices on the Rover and how they are connected to each other. It also describes all GPIO pins on every device.
 
 This device file also defines what POST functions a device/pin should perform.
-# Comments
- * Health monitoring
-   1. CPU Temperature
-   1. CPU Usage
-   1. RAM usage
-   1. Running processes
-   1. Linux/Kernel errors
-
-# Logging
-
-* Use Solid-State Drive for Logging
-
 # Rover State Machine
 
 * Easily expandable
