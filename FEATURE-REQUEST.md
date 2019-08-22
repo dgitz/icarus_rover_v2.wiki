@@ -14,6 +14,11 @@ As GitHub Issues list does not support issue prioritization, the following proce
 * Update command strategy
 
 ## BACK LOG 
+### Device
+* Support Thermistor (
+https://www.google.com/url?sa=t&source=web&rct=j&url=https://learn.adafruit.com/thermistor/using-a-thermistor&ved=2ahUKEwiAtOeml5bkAhXymuAKHYTXD9IQFjAAegQIARAB&usg=AOvVaw3TLXPvV0QHuFYu11rAjZM6&cshid=1566467803961 )
+
+
 ### Implement
 * Analog sensor driver
 * Bucket motor actuator driver
