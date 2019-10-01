@@ -48,6 +48,7 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=https://learn.adafruit.com/
 * Meet Diagnostic Spec: Sounds
 
 ### Infrastructure
+* Add node/topic scan to snapshot
 * Enable Recovery Mode
 * Enable system watchdog
 * Task Logger writes to RAM instead of SD Card (and periodic flush).
