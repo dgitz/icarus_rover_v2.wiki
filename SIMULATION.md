@@ -31,15 +31,15 @@ Use the Keyboard to drive the robot.  Current supported Commands:
 * ENTER Key: Set User Values to 0
 
 # Configuration
+## Add a new Model
+1. Create a new assembly for the part in <Folder>/Dropbox\ICARUS\Scout\MECHANICAL\Design\GazeboModels
+1. Insert the new part in this assembly
+1. Constrain the part such that the nominal orientation of the part is X-Forwards,Y-Left,Z-Up and place the origin at an easy point to reference.
+1. Save the Assembly
+1. Export the Assembly as an stl with units=millimeter
 
-## Update Model
-1. Open Model in Autodesk Inventor
-1. Export Model as .stl
-1. Open in MeshLab
-1. For Base Assembly:
-  1. Rotate Z-Axis by 270 degrees
-1. Export object as .dae
-1. Overwrite object in models/scout/ with this new .dae
+## Update an exiting model
+
 
 # References
 http://gazebosim.org/tutorials?tut=guided_i2
