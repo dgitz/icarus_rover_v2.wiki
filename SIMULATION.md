@@ -12,6 +12,7 @@ A simulated Scout Robot will be deployed in Gazebo.  The Simulated Scout will in
  * Transmits Simulated Sensor Data of Simulated Scout, such as Encoder, IMU, and others based on modeled Real Sensor profiles.
  * Also transmit current pose of Simulated Scout for debugging
 
+
 This allows the following:
  * Development of Pose Tasks based on Simulated Sensor Data
  * Development of Control Algorithms (PID Tuning)   
@@ -32,11 +33,13 @@ Use the Keyboard to drive the robot.  Current supported Commands:
 
 # Configuration
 ## Add a new Model
+In Windows Do:
 1. Create a new assembly for the part in <Folder>/Dropbox\ICARUS\Scout\MECHANICAL\Design\GazeboModels
 1. Insert the new part in this assembly
 1. Constrain the part such that the nominal orientation of the part is X-Forwards,Y-Left,Z-Up and place the origin at an easy point to reference.
 1. Save the Assembly
 1. Export the Assembly as an stl with units=millimeter
+Switch to Linux and Do:
 
 ## Update an exiting model
 
