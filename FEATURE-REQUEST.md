@@ -6,53 +6,7 @@ As GitHub Issues list does not support issue prioritization, the following proce
 3. Any User Stories not actively worked will be listed in this document, and prioritized here.  This list is repo-independent.
 
 # Feature Request
-## PRIORITIZED BACK LOG 
-### Implement
-* Motor protection circuit?  Auto-shutdown (no SW) based on position sensor feedback.
-### Documentation
-* Update config strategy
-* Update command strategy
-
 ## BACK LOG 
-### Device
-* Support Thermistor (
-https://www.google.com/url?sa=t&source=web&rct=j&url=https://learn.adafruit.com/thermistor/using-a-thermistor&ved=2ahUKEwiAtOeml5bkAhXymuAKHYTXD9IQFjAAegQIARAB&usg=AOvVaw3TLXPvV0QHuFYu11rAjZM6&cshid=1566467803961 )
-
-
-### Implement
-* Analog sensor driver
-* Bucket motor actuator driver
-* Bucket Kinematics
-
-### Calibration
-* IMU Magnetometer Calibration
-* IMU Mounting Angle Offset Calibration
-
-### Configuration
-
-### Fabrication
-* Drive Base fabrication
-
-### Pose
-* IMU Calibration
-* Support RTK Positioning 
-  - https://learn.sparkfun.com/tutorials/gps-rtk2-hookup-guide
-
-
-
-### Safety and Diagnostics
-* Remote EStop: [Sparkfun SAMD21 PRO RF](https://learn.sparkfun.com/tutorials/sparkfun-samd21-pro-rf-hookup-guide?_ga=2.42428770.652670281.1540806863-2080210690.1540806863&_gac=1.14353093.1540806863.CjwKCAjwvNXeBRAjEiwAjqYhFos3rHAWod5acpqdTc9DgcGEAWagfPK6QFF5ySHjwMOFbobQrCPIYBoCa-sQAvD_BwE) or _maybe_ [XBee Pro Series 1](https://www.sparkfun.com/products/8710)
-
-* Support TestBench Mode
-* Develop Power Monitoring/Reporting Functionality
-* Meet Diagnostic Spec: Sounds
-
-### Infrastructure
-* Add node/topic scan to snapshot
-* Enable Recovery Mode
-* Enable system watchdog
-* Task Logger writes to RAM instead of SD Card (and periodic flush).
-* Launch nodes from different packages
 * 2-way Sync config files based on timestamp modified
 * Fast Boot
 * Update launch files from DeviceFile
